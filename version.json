@@ -1,1295 +1,1310 @@
 {
-  "version": "1.0.3",
-  "sha256": "053b8f0be90210844d77df97a49d09477a877482f7d6413a66ae6b88179a1ee5",
+  "version": "1.0.6",
+  "sha256": "8e7a8e6735245e5acbc106dd35ed34e87b2cdea723b6ba0ef30e90f0acbdebd8",
   "files": [
     {
-      "path": "assets/adjustable_wrench-252gdv2s.glb",
-      "sha256": "fecb205a7612f1d91f39aaad2cdd817b32b6626bb1fd99f8913c20b855ef0fa3",
-      "size": 26752
+      "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
+      "sha256": "37bed8152dfe997d5f948beebb28df3eeeab2d748bff3702093b8c88d2a1240d",
+      "size": 36029
     },
     {
-      "path": "assets/ammunition_crate-n9h0gkh1.glb",
-      "sha256": "940cba91c7a2f62b7b903bd6eaee6c6ff3a629d25fb35e5ce27d93615bd41313",
-      "size": 30992
+      "path": "assets/ammunition_crate-n9h0gkh1.glb.b64.txt",
+      "sha256": "cb2794ac3ac11751bca3d946ca0e2f2253fe3518f94a5d8f5221abe87ac5478f",
+      "size": 41738
     },
     {
-      "path": "assets/angled_fore_grip-zkctd0j6.glb",
-      "sha256": "4cdcc00dd9e9209ac3a7772164fa3ef3b4e0c3c3ca8b2adb6f9d6627c494fa8e",
-      "size": 11736
+      "path": "assets/angled_fore_grip-zkctd0j6.glb.b64.txt",
+      "sha256": "8172dc7be7811040ed5888e58855155efdf873d766d527b508c673b6852c7aed",
+      "size": 15805
     },
     {
-      "path": "assets/anti_materiel_rifle-5y8akd1x.glb",
-      "sha256": "4fe97f12720c2e2f49a768e8c183ec4dff0fc4ae6bbabc226a94487d1566aa56",
-      "size": 215972
+      "path": "assets/anti_materiel_rifle-5y8akd1x.glb.b64.txt",
+      "sha256": "2e271d11b790011ca12286f02748814819e67dd1f9bf133f0039fc4641f2700f",
+      "size": 290844
     },
     {
-      "path": "assets/armoury_ceiling_panel-6jjab4rq.glb",
-      "sha256": "ea7822642c43245bace235818a13abadbc22d41e2f2d619f62b900793dd9a0f6",
-      "size": 8044
+      "path": "assets/armoury_ceiling_panel-6jjab4rq.glb.b64.txt",
+      "sha256": "23defb3a953e10b166941e14874c3145e8f5dbce3c74b562a052035cfb61e77a",
+      "size": 10836
     },
     {
-      "path": "assets/armoury_door-hjffr82j.glb",
-      "sha256": "6551d3d3b1f425d54734cbe9c563e64abf001686ae54cc4dc0e16e9f01a16f49",
-      "size": 22540
+      "path": "assets/armoury_door-hjffr82j.glb.b64.txt",
+      "sha256": "e9226319fdd819011a461a4203cc711aa650230b4f298b9ac71e14a3cd67e266",
+      "size": 30357
     },
     {
-      "path": "assets/armoury_floor_tile-06yz2atn.glb",
-      "sha256": "1b2ae4fc63ee36950b440b2fce505f152b4e8693c2a866476b69c932f47219c2",
-      "size": 9052
+      "path": "assets/armoury_floor_tile-06yz2atn.glb.b64.txt",
+      "sha256": "ed854a387f2368ccded0e9f60f67dc4e610c4f55307c953f6cba543ec09730f8",
+      "size": 12193
     },
     {
-      "path": "assets/armoury_shelf_unit-q529m4rj.glb",
-      "sha256": "82cb4f2ee66150ef4758abb7af4b5b95cc8d11aee7e41246eaf9cf99835e5034",
-      "size": 28212
+      "path": "assets/armoury_shelf_unit-q529m4rj.glb.b64.txt",
+      "sha256": "068b3c08190e4dc8ccc76557cb184ee11ff18d13880d191255ea9aae6f4d4c78",
+      "size": 37993
     },
     {
-      "path": "assets/armoury_wall_panel-r5p8np98.glb",
-      "sha256": "8d651f829993466b0e4861e8e657c75f04eac404c6b768ce21e0fbb84dfd8e4a",
-      "size": 12088
+      "path": "assets/armoury_wall_panel-r5p8np98.glb.b64.txt",
+      "sha256": "4cc82a69aade30a1101ad45ca65ca56e8589e4bc1226c54aaa154956845c9030",
+      "size": 16282
     },
     {
-      "path": "assets/baseball_bat-hkxrqh15.glb",
-      "sha256": "a74571e5ac4e577e84d914f7bf6929b801e9f488149c665e48d80e547aa68c8f",
-      "size": 53504
+      "path": "assets/baseball_bat-hkxrqh15.glb.b64.txt",
+      "sha256": "596698f62a2ba24de2f9d383a73a5da815d5f306f2e6a5a51f53a45d9e84e8bd",
+      "size": 72054
     },
     {
-      "path": "assets/bathrobe-64szkjr7.glb",
-      "sha256": "9700f03d38c5cd51d71372d01213899d984a0497a453e1d5f0dd9aefae1ceb1b",
-      "size": 1837624
+      "path": "assets/bathrobe-64szkjr7.glb.b64.txt",
+      "sha256": "b2d375a707d1c99598f32bb21b707574ddf1ca2785a83843ba7c7a522952bbf5",
+      "size": 2474670
     },
     {
-      "path": "assets/battle_marksman_rifle-kjwdtand.glb",
-      "sha256": "d7059af09da8c413bdb84e262c59cbd6e4c3da32b139512332a4baa46329b6d4",
-      "size": 124788
+      "path": "assets/battle_marksman_rifle-kjwdtand.glb.b64.txt",
+      "sha256": "0a20887c3379366c3d3899edd03e23d847e160c411aefe06149ed740d259c493",
+      "size": 168048
     },
     {
-      "path": "assets/battle_rifle-785nbdkr.glb",
-      "sha256": "f635c4adfc0b191b8da91679780909a4c930927359335e708d31bcaefcc09ffa",
-      "size": 110336
+      "path": "assets/battle_rifle-785nbdkr.glb.b64.txt",
+      "sha256": "144da88d052f28df4341ad3c043065da53918a46ee8c48439bfeda69a995019e",
+      "size": 148588
     },
     {
-      "path": "assets/bayonet-m03x450n.glb",
-      "sha256": "2ab957cc9ea5472cd9471140fd280da8f13d19f1c11847252582296b76319e86",
-      "size": 27368
+      "path": "assets/bayonet-m03x450n.glb.b64.txt",
+      "sha256": "17922b8ba80639da558becffe194cca95e49d41a3e08a8fa8ffb85cc927e62e1",
+      "size": 36857
     },
     {
-      "path": "assets/bloater-bkw33hjx.glb",
-      "sha256": "c580c90e784741c6ac0645668a047024d82096b1edac5cf26db1c5023376e42b",
-      "size": 1069052
+      "path": "assets/bike_body1-vsapq3er.jpg.b64.txt",
+      "sha256": "8e45ee7b90dec03524d63ba73092a0f09bce16ee0830efd8e2810bf05006c55f",
+      "size": 230426
     },
     {
-      "path": "assets/bowie_knife-n4maphb1.glb",
-      "sha256": "0348ee5041509ccbf5fd7512bbd727e839d644df1ab97a6fc46b6642e2a2b8a8",
-      "size": 24924
+      "path": "assets/bike_body2-rj58z094.jpg.b64.txt",
+      "sha256": "a1e743f93ac2746c4483fcdbe6d63a219a3e86e48c0950f0b37b8c96c44d837b",
+      "size": 239669
     },
     {
-      "path": "assets/break_grenade_launcher-e6j4hcm4.glb",
-      "sha256": "bc1fee92c8bd29860fdf78ec9855c397b203ad9276c0c5c84e9e314a903238fa",
-      "size": 92116
+      "path": "assets/bloater-bkw33hjx.glb.b64.txt",
+      "sha256": "7fe7c18b1f8a24f52d3d79a120382e4f01a4f114b7d838650ac139d7153b9e1f",
+      "size": 1439659
     },
     {
-      "path": "assets/break_top_revolver-k39w2q7w.glb",
-      "sha256": "6c90cec45c3ff082edf3b5ae58e96f920025aefcdc8d938afaa3fee0bc79ffd0",
-      "size": 45644
+      "path": "assets/bowie_knife-n4maphb1.glb.b64.txt",
+      "sha256": "e097514561b89641f63b0f743bc3c6b46b07a3a00a3dde74214d9e5626449286",
+      "size": 33565
     },
     {
-      "path": "assets/brute-8873k8j6.glb",
-      "sha256": "d9e6dcb8f096ccc2d83ca19bff0bf4263658ace99091364bc23f5ffef4e1e5ce",
-      "size": 1137640
+      "path": "assets/break_grenade_launcher-e6j4hcm4.glb.b64.txt",
+      "sha256": "433b01d519b59cbc901f1fc3996b8d09e7109b946b0328b80107c76d8b5ffc30",
+      "size": 124053
     },
     {
-      "path": "assets/bullpup_anti_materiel_rifle-08mqct5f.glb",
-      "sha256": "00a9c950c44ffb0271ac833176da359583890693efc81785b70abc1c5659f92d",
-      "size": 119840
+      "path": "assets/break_top_revolver-k39w2q7w.glb.b64.txt",
+      "sha256": "d66c9d404e04e1db3be98b630fa8a22aa4a02fad82b7db8115df770b02a6467c",
+      "size": 61469
     },
     {
-      "path": "assets/bullpup_battle_rifle-rzaasc08.glb",
-      "sha256": "fa9b6eb375d75ca2b656e139c8114270c4ebdd9ec15c34beaaf3541d73041c1e",
-      "size": 125248
+      "path": "assets/brute-8873k8j6.glb.b64.txt",
+      "sha256": "c9da710ba6644a7ac5453ea5d97b60704ec210dbddb52abf7908fed1126393b9",
+      "size": 1532025
     },
     {
-      "path": "assets/bullpup_marksman_rifle-9n508jva.glb",
-      "sha256": "f8d56a6314cb67a09726707557ae12f64ac3f12a14da519143ae09c4e6871dc0",
-      "size": 124052
+      "path": "assets/bullpup_anti_materiel_rifle-08mqct5f.glb.b64.txt",
+      "sha256": "273501c5629d3a8903de662e2d187d674170d18b0363801fd8eb3130dcac4b02",
+      "size": 161386
     },
     {
-      "path": "assets/bullpup_rifle-vyts8wh0.glb",
-      "sha256": "ce2d646cbadc04a0f50bbf2576f817e00db69c46d11f65cc6a91717c7f07c99a",
-      "size": 88084
+      "path": "assets/bullpup_battle_rifle-rzaasc08.glb.b64.txt",
+      "sha256": "7be2e1ee513efab16c012030242ab2a0a76a42bac6510f1cb2ebdea40a105a49",
+      "size": 168671
     },
     {
-      "path": "assets/bullpup_shotgun-wh03y3vn.glb",
-      "sha256": "4c542113e78dceda748fa108b914a4390cc9138faee723e39145d31c777fdeda",
-      "size": 121688
+      "path": "assets/bullpup_marksman_rifle-9n508jva.glb.b64.txt",
+      "sha256": "d9833b9d9af20467be9bd552140eb011b421e59123320d686de5adcd651009be",
+      "size": 167059
     },
     {
-      "path": "assets/bullpup_smg-7trjhk0k.glb",
-      "sha256": "50ca12e0a3bb43bf9d186665b1d8736c47bbc3a7d7825610fb2204279dd088df",
-      "size": 77360
+      "path": "assets/bullpup_rifle-vyts8wh0.glb.b64.txt",
+      "sha256": "7d14315d5172ea3bfe18cadc94db8f37a00a0f619dd24c93f9968aad62e2b186",
+      "size": 118623
     },
     {
-      "path": "assets/butcher-3xapg9mz.glb",
-      "sha256": "bac7e869b91df1537c9090e971135923c6eede610b331ff63fe82cfe22f6854c",
-      "size": 1008408
+      "path": "assets/bullpup_shotgun-wh03y3vn.glb.b64.txt",
+      "sha256": "68840c8b775f86884a3b2d5518c92e0ed6ce43485720b2d08c44cda6d2a0d8ea",
+      "size": 163875
     },
     {
-      "path": "assets/canted_reflex_sight-11fwfmfb.glb",
-      "sha256": "a6c6bf974081eb2d4d347a8b16686282cff034803e4a079d0b0ee90a95188a6a",
-      "size": 16004
+      "path": "assets/bullpup_smg-7trjhk0k.glb.b64.txt",
+      "sha256": "9d163496224ff147ac4b6cec22f0c9765a98c5d3b653fcf108d2319614dccd00",
+      "size": 104180
     },
     {
-      "path": "assets/carbine_length_smg-rs3hw4b2.glb",
-      "sha256": "4ed1611d6624052f5f612e1885edacefadf28df34128324c0367e15af37b2575",
-      "size": 89900
+      "path": "assets/butcher-3xapg9mz.glb.b64.txt",
+      "sha256": "959f6a6d01d75f2d9b91c45c85e308dac02cdafbdba50661fd42be97664f5853",
+      "size": 1357990
     },
     {
-      "path": "assets/carry_handle_rifle-z6ym1maj.glb",
-      "sha256": "8d90f0f307b278fab69edd486018b667803fd7e6617b5265632acbfecf6ea194",
-      "size": 96872
+      "path": "assets/canted_reflex_sight-11fwfmfb.glb.b64.txt",
+      "sha256": "866939a303e357691b49270f9eb596d933fda8b33e67a3d8c32462a5373207c8",
+      "size": 21554
     },
     {
-      "path": "assets/chassis_bolt_sniper-p4vg3t1s.glb",
-      "sha256": "681b1f79927aadd3a364179c598918e95d4c61c46da1305af9273771066566c1",
-      "size": 146132
+      "path": "assets/carbine_length_smg-rs3hw4b2.glb.b64.txt",
+      "sha256": "73e172567d6b0cea3a32b5d72bdde08d142ee30e42132d5c222acfb2cd0947d2",
+      "size": 121067
     },
     {
-      "path": "assets/chef-m1dj0303.glb",
-      "sha256": "c8205b161748e7ff3c0447ebaab16187c147f0cb34bae58ac471478654da344b",
-      "size": 980112
+      "path": "assets/carry_handle_rifle-z6ym1maj.glb.b64.txt",
+      "sha256": "847757f9d2c15824a5095c9214d20c3f3cd445631c2066e1e85c9ed1b2df79ac",
+      "size": 130456
     },
     {
-      "path": "assets/classic_straight_magazine_smg-agmzpwj9.glb",
-      "sha256": "2f226c72a40308b3f00c0a0ff6f28f70ac15671da4939adb6d04c59cc8f353a2",
-      "size": 79300
+      "path": "assets/chassis_bolt_sniper-p4vg3t1s.glb.b64.txt",
+      "sha256": "4cebaf5b31e067c913a6855fc71cd733273e1afe1e5c4be90cce67e79a8826d0",
+      "size": 196793
     },
     {
-      "path": "assets/cleaning_kit-mb7xc7hk.glb",
-      "sha256": "5a9a378cded8b9ec73581dca41f3c339af8a7a1bfd226a0b73081261bd34fbc1",
-      "size": 35576
+      "path": "assets/chef-m1dj0303.glb.b64.txt",
+      "sha256": "fa99b6ffd1889b35e1faa2e6ca42cfe1c6a67460a33a1bdcbb75540da6094f2f",
+      "size": 1319885
     },
     {
-      "path": "assets/closed_hard_case-knb7vfeh.glb",
-      "sha256": "b1e867abfcd465a3706b286506bc04127e5b0ad657f4659dab1e022610544669",
-      "size": 47372
+      "path": "assets/classic_straight_magazine_smg-agmzpwj9.glb.b64.txt",
+      "sha256": "703fcee17d48fa3a0a025fb7455d34cfc433e7086a41805de8f48b6e539295d8",
+      "size": 106794
     },
     {
-      "path": "assets/collapsing_stock-fc7dec6w.glb",
-      "sha256": "28acac38a6ccc8097d2c49bd812f8948ce84158cf180d6cad151ca9252a69016",
-      "size": 18608
+      "path": "assets/cleaning_kit-mb7xc7hk.glb.b64.txt",
+      "sha256": "a6742f8bb817f755c227d3df2c08cf4b63fc7d39fc9de69f7af45f5842c68340",
+      "size": 47911
     },
     {
-      "path": "assets/collar0-xv03a02j.mp3",
-      "sha256": "180fa7bbcb63a50192116a0e006ebaa4842466ce7342c467e02114753cf12b18",
-      "size": 30447
+      "path": "assets/closed_hard_case-knb7vfeh.glb.b64.txt",
+      "sha256": "8235fda2c489721adde9d2c6360dbb97fba40ad7926eb602a5917c7cc50f62b7",
+      "size": 63796
     },
     {
-      "path": "assets/collar1-z04qhq17.mp3",
-      "sha256": "6fedafcdbef77b0caf32460c05c7195dcd41c7e1aae88c7ff6850fb046eafb61",
-      "size": 88623
+      "path": "assets/collapsing_stock-fc7dec6w.glb.b64.txt",
+      "sha256": "de471eb040ae30e8e169312d813993ecb712cff7d55763e9751b2901349dbeae",
+      "size": 25061
     },
     {
-      "path": "assets/collar2-0xkw9qen.mp3",
-      "sha256": "82feadfbc5b2b285a330d7545d4ccfb50fe6a9ffb3d62e8733c829e8681b5a0a",
-      "size": 46287
+      "path": "assets/collar0-xv03a02j.mp3.b64.txt",
+      "sha256": "e2a23f2555e9c1b5d9273a1c953a9eb8bd20e409743fbbd770685731d78c880f",
+      "size": 41002
     },
     {
-      "path": "assets/combat_knife-f1bx6wmz.glb",
-      "sha256": "c87f36df5e7fa76d68b8dc3c73bb89e2fb404609ee2a46c1db96f9efa3cf23d6",
-      "size": 26304
+      "path": "assets/collar1-z04qhq17.mp3.b64.txt",
+      "sha256": "3ad797711b88211df77149f0a5e472687808b513740f44e666d7d4f4eec9a8c6",
+      "size": 119346
     },
     {
-      "path": "assets/compact_anti_tank_tube-775fx7jz.glb",
-      "sha256": "fff6f75d78c859f954e350053114da45356b65fb9028b38daffac438e8e7cc89",
-      "size": 90768
+      "path": "assets/collar2-0xkw9qen.mp3.b64.txt",
+      "sha256": "b7a0e0b15bb22139d02e5bdb79b981f6a5120201d57f804c0fc36eab3364e5c9",
+      "size": 62334
     },
     {
-      "path": "assets/compact_pistol-57vf0b1c.glb",
-      "sha256": "61cbfed153c3c693dc6aaba2399ad74805d9f442af697146e49d0b0454ff9842",
-      "size": 41964
+      "path": "assets/combat_knife-f1bx6wmz.glb.b64.txt",
+      "sha256": "19c91dd066c633b525fc06d3c18d76006ce1d2cb8d3330ceecb5b9565af69789",
+      "size": 35423
     },
     {
-      "path": "assets/compensator-a6gpg3v9.glb",
-      "sha256": "f92634e2c254512c2dff0e55888dcb4786840bb8d2de98abc43e14a8d3fb1457",
-      "size": 18660
+      "path": "assets/compact_anti_tank_tube-775fx7jz.glb.b64.txt",
+      "sha256": "b84729d6b48e8c3f3e4798806f0453323c37cfffbf44d520d3893724daa6283d",
+      "size": 122235
     },
     {
-      "path": "assets/cop-zchdkt22.glb",
-      "sha256": "0fb1947421692cbb6276eb2c177587f71b7dba34c7324c0d307c5d3f22846ca4",
-      "size": 1285284
+      "path": "assets/compact_pistol-57vf0b1c.glb.b64.txt",
+      "sha256": "d4b98ba20a8bb6df59f4ea2a2e66209863a0793eb749f282f2f431bb031d7eef",
+      "size": 56512
     },
     {
-      "path": "assets/cricket_bat-tb7yr32n.glb",
-      "sha256": "ad3e8eb2f93b3823316cc01128ab51723c55e7ef501ce84d97c080cc6c97bc64",
-      "size": 62892
+      "path": "assets/compensator-a6gpg3v9.glb.b64.txt",
+      "sha256": "d78a651f14df86cf19512f432497f873bdaa088b3b4a72d4c0ed724afe6d7e2d",
+      "size": 25129
     },
     {
-      "path": "assets/crowbar-ax83175t.glb",
-      "sha256": "ab9accb6f2aec8d1bff717e12493eb20d3200fa39ff7c999ae2d3210bde26496",
-      "size": 26772
+      "path": "assets/cop-zchdkt22.glb.b64.txt",
+      "sha256": "9267a350235117870add42955ace65c5229cb26a031c8f3d58643e9aadb541a0",
+      "size": 1730850
     },
     {
-      "path": "assets/curved_karambit_knife-zwqnez2a.glb",
-      "sha256": "e5e37a19dc831eaa0738437fb89539b5140b8602943308de6deba9fdccef78b2",
-      "size": 24688
+      "path": "assets/cricket_bat-tb7yr32n.glb.b64.txt",
+      "sha256": "23bb526caceb71991046383abba48d7a50a9c2030b57eb8589ea2e106558a630",
+      "size": 84695
     },
     {
-      "path": "assets/curved_sword-bdeg0mxd.glb",
-      "sha256": "71aeb24442807c6bc3e3b207de8ab0890c0af4a7efe9ecc5a41c306f20a9ca82",
-      "size": 43356
+      "path": "assets/crowbar-ax83175t.glb.b64.txt",
+      "sha256": "9f761a60fc9df3a809edea061ee94de4778b52a01ae31a279247efb35d8d165a",
+      "size": 36053
     },
     {
-      "path": "assets/demolition_charge-cgppq68p.glb",
-      "sha256": "f2b1ddd615ae58823fa40bb1d2eb2a629adf24ca8a21a52b6e7d5b2dc6de2234",
-      "size": 42756
+      "path": "assets/curved_karambit_knife-zwqnez2a.glb.b64.txt",
+      "sha256": "608150e60dd249baf38d2b1303f35d17e39c5dc410a68aa36e1129bb15edfa35",
+      "size": 33250
     },
     {
-      "path": "assets/disposable_launcher_tube-hsyrhwd3.glb",
-      "sha256": "5d84d95bb03de1d7f2c27b6d2448e4156164551464161bbbf3a786732f114002",
-      "size": 82624
+      "path": "assets/curved_sword-bdeg0mxd.glb.b64.txt",
+      "sha256": "5b756da3b00d1881b91e19e287b94f1f0bea4cb896caa048a3c73399682e8fba",
+      "size": 58387
     },
     {
-      "path": "assets/dog1-d7cxykzw.mp3",
-      "sha256": "de883414d5b3f3253166d546459e1cdb02b70af77bf70df4d456ea6f5bde7bef",
-      "size": 117711
+      "path": "assets/demolition_charge-cgppq68p.glb.b64.txt",
+      "sha256": "352cb586a163cfd50c93237a85c57a18b553802a4edeef0a63ed65ba77e9dd04",
+      "size": 57579
     },
     {
-      "path": "assets/dog2-k824wkbw.mp3",
-      "sha256": "16dc790f9fc06ce9262e664c81a2ace3b72a3747b306c5798fa92930a86a1277",
-      "size": 183087
+      "path": "assets/disposable_launcher_tube-hsyrhwd3.glb.b64.txt",
+      "sha256": "210fc9894670de69bbc0e73f2b29190e01ccc8fb34a2241eeee1af4aecb6d657",
+      "size": 111270
     },
     {
-      "path": "assets/dog3-m2jf71az.mp3",
-      "sha256": "6597337b19c914b93fd1c15a738c755aad885061405e8846ebdaa55c421a6e6b",
-      "size": 140175
+      "path": "assets/dog1-d7cxykzw.mp3.b64.txt",
+      "sha256": "0265875cbab72e7f1ee36afa79d16dd52c33d0183e5e3ce1445b5e9ef39844b2",
+      "size": 158518
     },
     {
-      "path": "assets/drum_fed_smg-6xzn6myf.glb",
-      "sha256": "96722061750687a139f6c65b49aadd9e54f7479b0905d451ce24e41b7f96e0f5",
-      "size": 113836
+      "path": "assets/dog2-k824wkbw.mp3.b64.txt",
+      "sha256": "f9bf7bc05c938a5071bd843624bb49f6634019b55f9925537c252722c4a699cd",
+      "size": 246558
     },
     {
-      "path": "assets/drum_fed_squad_gun-06nq8tb2.glb",
-      "sha256": "30b259b08becfe53a861b3fde7393bb4ce9203ebd68d4cb7f3efc1503f73baf7",
-      "size": 150440
+      "path": "assets/dog3-m2jf71az.mp3.b64.txt",
+      "sha256": "d7e3683d38a70ac135aecb78741ad731705b3bd6d70dcdc4390dbfffa4ee6e87",
+      "size": 188770
     },
     {
-      "path": "assets/drum_magazine-qzbrzm1w.glb",
-      "sha256": "7f01dd95b177e67e0c0ca21d860e4ccb2250c491f38f32be43e7e3cc7f315033",
-      "size": 13648
+      "path": "assets/drum_fed_smg-6xzn6myf.glb.b64.txt",
+      "sha256": "ba21efcb03b600cb5460b47837aa93549d7242bdfd812c6d03b7899e3b9c47c7",
+      "size": 153302
     },
     {
-      "path": "assets/extended_pistol_magazine-5g075962.glb",
-      "sha256": "eae600f5a560036619eeb449bdb0fe8a0e86bf885ede0acea9455fd5be4df53b",
-      "size": 7012
+      "path": "assets/drum_fed_squad_gun-06nq8tb2.glb.b64.txt",
+      "sha256": "cc5ba290c8fe6e0dc43356287eea2f2b4dc5923575a8e901bc0b3bd1c07ec84c",
+      "size": 202594
     },
     {
-      "path": "assets/extended_rifle_magazine-00wddyfp.glb",
-      "sha256": "bcfbbee13b7a06269587ad67ff607ba46e7c05a55ebe61c211f12ace7d7b170e",
-      "size": 15032
+      "path": "assets/drum_magazine-qzbrzm1w.glb.b64.txt",
+      "sha256": "6d7cc95017ecffd0f9a9a19349bea0ed89d67ee66b973621fdc2f3c1734c1129",
+      "size": 18383
     },
     {
-      "path": "assets/felling_axe-516rth35.glb",
-      "sha256": "c52875aa73c3f9748551f0e986d271fe28bbb7ec13dc5aebed2e0e0b70c42757",
-      "size": 62156
+      "path": "assets/extended_pistol_magazine-5g075962.glb.b64.txt",
+      "sha256": "eb764fb3e4bf0c8020efc0ffd32f360b7b4ae6fd8fedbb9c43f97b8babb1f746",
+      "size": 9446
     },
     {
-      "path": "assets/fire_axe-71pxhnh4.glb",
-      "sha256": "34f7d00140ae817f1ea5dc8773c6ec48ae80a76cca23128b527ad0eb38ac52af",
-      "size": 61636
+      "path": "assets/extended_rifle_magazine-00wddyfp.glb.b64.txt",
+      "sha256": "fd0eaa9472539132c3c4fe4204f64f7bff9e33755f472dc295ceda929da7a06e",
+      "size": 20245
     },
     {
-      "path": "assets/fixed_stock-jvazm26q.glb",
-      "sha256": "d9f9ec4aa90ecd8b48658699e2ab7fe263000a8834b5b506c18f9523d9acb9c3",
-      "size": 20988
+      "path": "assets/felling_axe-516rth35.glb.b64.txt",
+      "sha256": "853e0f8fb9deaeffc56ca81ea6d2449b9814da58b3c54d68124b1df96a0b35f0",
+      "size": 83705
     },
     {
-      "path": "assets/flare_pistol-gdvr0162.glb",
-      "sha256": "0cccb40183dbe51eefaaecc1f1e6314edd9455d600dd4b293ed3386d533ae298",
-      "size": 64276
+      "path": "assets/fire_axe-71pxhnh4.glb.b64.txt",
+      "sha256": "74d8f2f763191d28c7d65bc158f6f8881d8b9b6688cbc38ae58f43a6abc90626",
+      "size": 83006
     },
     {
-      "path": "assets/flash_grenade-hk4m0664.glb",
-      "sha256": "046a2290c415babc1c848fec268c41c0c2eeca785d782ff212d7de44d8e007e9",
-      "size": 31820
+      "path": "assets/fixed_stock-jvazm26q.glb.b64.txt",
+      "sha256": "7c1986f43acc0e7dc52e99b98c39dd06e87751b4f2bd1567fc07675ee5d3452c",
+      "size": 28264
     },
     {
-      "path": "assets/flash_hider-g2kt0s8r.glb",
-      "sha256": "766510516fb8ae10512999f3f5b08cb83f3597d4f674a32bb3b50cf7b131976f",
-      "size": 10336
+      "path": "assets/flare_pistol-gdvr0162.glb.b64.txt",
+      "sha256": "ba43a5f4416a33f7870bd3caf3f4643dd904b7c846edd8b205f9eda380785532",
+      "size": 86562
     },
     {
-      "path": "assets/floor_rifle_rack-5m8dk8cz.glb",
-      "sha256": "319ef4f32986797402f065cef998800228d8d0c69546279adb41fd93372dda48",
-      "size": 33772
+      "path": "assets/flash_grenade-hk4m0664.glb.b64.txt",
+      "sha256": "cf64783decd8d9d9c456db8a846e19d6ebd009b5dc23e7010f51ecfeb49f3f59",
+      "size": 42853
     },
     {
-      "path": "assets/folding_chassis_sniper-pfe8x6nj.glb",
-      "sha256": "743566fa6c160f4c553d3781c3acd1f92e1553f644e13796a1b11ff7362a6586",
-      "size": 143272
+      "path": "assets/flash_hider-g2kt0s8r.glb.b64.txt",
+      "sha256": "16aac7301da4012e58dc725283ca46ccf3d3cf79647ced1bbd0083c6baf9bd18",
+      "size": 13922
     },
     {
-      "path": "assets/folding_stock-f9f4bh52.glb",
-      "sha256": "8258257c4f3edeabf97ff511e23c3dfe7b4e3aedf84f508fcd4a1cbae4392716",
-      "size": 21548
+      "path": "assets/floor_rifle_rack-5m8dk8cz.glb.b64.txt",
+      "sha256": "338aa4f737f01114855494887695b230a54f6f43039c30cfc64554ba75d661c9",
+      "size": 45483
     },
     {
-      "path": "assets/folding_stock_rifle-ear91nfz.glb",
-      "sha256": "a3f50ac622075d7673c2ce75795eea0127a35cc1e964b2a66d5351871663643e",
-      "size": 97164
+      "path": "assets/folding_chassis_sniper-pfe8x6nj.glb.b64.txt",
+      "sha256": "9db4a6614cb281e4c221284280b3a18e9e38c9aa41ea0709309d3f222ce59ee0",
+      "size": 192943
     },
     {
-      "path": "assets/folding_stock_smg-wsgtc2dt.glb",
-      "sha256": "b96c1d50b5e5781fde4e29beab765af959bb7245939a2e50902d035f44360bef",
-      "size": 79280
+      "path": "assets/folding_stock-f9f4bh52.glb.b64.txt",
+      "sha256": "e1963405e4b4959560e7b8302cfb5461a3ba3e4336f6d59f4344f171d9e3340b",
+      "size": 29020
     },
     {
-      "path": "assets/fragmentation_grenade-0rvtdjn6.glb",
-      "sha256": "a181fdc7948c3b3c6e446b441468d0cfc0ddeced3edd5aa22e0a06bd45c8fa1a",
-      "size": 26704
+      "path": "assets/folding_stock_rifle-ear91nfz.glb.b64.txt",
+      "sha256": "9e58cfaba9dfbd02fed316825be7498a3882899c73aff9b9f88938390c696646",
+      "size": 130848
     },
     {
-      "path": "assets/gas_grenade-hg9rtnbk.glb",
-      "sha256": "adc02c046acb19b457364a1344745b64eab30dfcb733c1b8567f7b5c5db0849b",
-      "size": 32460
+      "path": "assets/folding_stock_smg-wsgtc2dt.glb.b64.txt",
+      "sha256": "24a43b634176afa94ac8799ffce4debe13d669ae257d20fe7890ce365e353aae",
+      "size": 106766
     },
     {
-      "path": "assets/general_purpose_machine_gun-qbw9ftgw.glb",
-      "sha256": "ded56387c752768273a8fcae1c8d923a77b3aa1e6fb2789d69fb3f8389978988",
-      "size": 142112
+      "path": "assets/fragmentation_grenade-0rvtdjn6.glb.b64.txt",
+      "sha256": "8a416c58dab39f7079649632df131990bb857493abc17691a1824409d67dc25d",
+      "size": 35965
     },
     {
-      "path": "assets/german_shepherd-pptrtpjm.glb",
-      "sha256": "466657bf50ad95f9dff630f0c5678db39ba76837f7281ef748108e43dd4f28a7",
-      "size": 770864
+      "path": "assets/gas_grenade-hg9rtnbk.glb.b64.txt",
+      "sha256": "819b16743844888c5878cf5fff17fd2619d4bac4e10af8a28220d795b8f74414",
+      "size": 43713
     },
     {
-      "path": "assets/green_sweater-j6twwbxb.glb",
-      "sha256": "70f26d82b85a7eb593923ac9936ff97d95531e49370ae1ccebf2573c3cc307dd",
-      "size": 1216716
+      "path": "assets/general_purpose_machine_gun-qbw9ftgw.glb.b64.txt",
+      "sha256": "c527abcd7df372352c85debf11c8725dd6110c4fb5c9086c4b7de0159dd0833b",
+      "size": 191379
     },
     {
-      "path": "assets/grocer-22dnr59c.glb",
-      "sha256": "0bff3e456c11dc15d04ffab1936c34d2b8d2b40b6474fc091ce19c498a0fa89b",
-      "size": 1738684
+      "path": "assets/german_shepherd-pptrtpjm.glb.b64.txt",
+      "sha256": "dcef489e053cfdc938a8da8d9e04d54f630e84f3f547943e54b7fe3012184fe3",
+      "size": 1038099
     },
     {
-      "path": "assets/gunsmith_bench-st5rbs20.glb",
-      "sha256": "6578a994332c5237699f5e2a2d0e3fb90cc7c03e6605643514cb64b1e1732b07",
-      "size": 43288
+      "path": "assets/green_sweater-j6twwbxb.glb.b64.txt",
+      "sha256": "79055e7181c5f26a385c78bd064ad4cdd0b2721bff52aeaa2744907af40857f2",
+      "size": 1638511
     },
     {
-      "path": "assets/hand_stop-995d3q7w.glb",
-      "sha256": "7eb10e8fee31f49fa1215ac808765c97381bf007996fa8819a2d7cb1d5390cac",
-      "size": 7660
+      "path": "assets/grocer-22dnr59c.glb.b64.txt",
+      "sha256": "1dcd1ab82cbc45e2623e29b0b17ee4e51c448886bd22dd0a82e588e8bc7ad106",
+      "size": 2341431
     },
     {
-      "path": "assets/heavy_barrel_sniper-mw0br1me.glb",
-      "sha256": "b274bbbc08c65ef3fa506b73b816e66e0d106187ef4eeb98afe6ef6f0b9a2755",
-      "size": 126288
+      "path": "assets/gunsmith_bench-st5rbs20.glb.b64.txt",
+      "sha256": "8a3cd94f477d96ea31ad467543a4458dc6ce54a954f285b37b1c780341e55b30",
+      "size": 58298
     },
     {
-      "path": "assets/heavy_tri_rail_carbine-y16mect2.glb",
-      "sha256": "4f53e149b11dbe74c888fd094b76ab1fb66fce2e4372cd3861398813fcdb1a6d",
-      "size": 104536
+      "path": "assets/hand_stop-995d3q7w.glb.b64.txt",
+      "sha256": "99dbeb2e149db85978d2da51c618f711bef8d6779c54003222b5c086b89e9d8e",
+      "size": 10319
     },
     {
-      "path": "assets/heavy_tripod_machine_gun-08g2vgv2.glb",
-      "sha256": "822e18cd565073c210a667ba253ded450bcc9250ae0958bf574147d31afa268d",
-      "size": 153936
+      "path": "assets/heavy_barrel_sniper-mw0br1me.glb.b64.txt",
+      "sha256": "f0a3e5f92b21dec47339ce6d0970392febfd972ebee63f403a5f6565287b55e0",
+      "size": 170068
     },
     {
-      "path": "assets/holographic_sight-9ybbvb6h.glb",
-      "sha256": "0a90899fbc3f2592546b8a5fd1fa69d37ac4650f97b6b84a195131435747fa18",
-      "size": 23828
+      "path": "assets/heavy_tri_rail_carbine-y16mect2.glb.b64.txt",
+      "sha256": "21c6bf743723108afbdfc181cd94c775b6ea5b0a00696c16b4bcbcd8c142c3e6",
+      "size": 140778
     },
     {
-      "path": "assets/improvised_firebomb-4bxbxdbx.glb",
-      "sha256": "db016ee417fb5aac5316f26ed5c2ae3b5b0068e7d36946bff1a23c8be8d1a931",
-      "size": 34616
+      "path": "assets/heavy_tripod_machine_gun-08g2vgv2.glb.b64.txt",
+      "sha256": "76fb661f9525eddab79d0ab28b3fa2c492dfbdcf68e51ba8390b6f0847a99fcc",
+      "size": 207301
     },
     {
-      "path": "assets/incendiary_grenade-2818r531.glb",
-      "sha256": "352b779be51d214b183124e2e5376531fae59244dcd6f83d7defc461c86b69c0",
-      "size": 25384
+      "path": "assets/holographic_sight-9ybbvb6h.glb.b64.txt",
+      "sha256": "fb70507b1bf024cae82e9386672879dd17beaa3692a2834fa099667b4c430316",
+      "size": 32090
     },
     {
-      "path": "assets/index-0d52kk93.css",
-      "sha256": "59983427b5d14467cecd290f0bded668a7809eea105b614a263e0e06a862ca45",
-      "size": 75158
+      "path": "assets/improvised_firebomb-4bxbxdbx.glb.b64.txt",
+      "sha256": "785aaf1ee66cbc2e107c52e2c4fe83d6ec1593e12634ffee285c393723e3128a",
+      "size": 46618
     },
     {
-      "path": "assets/index-wbfm2qjs.js",
-      "sha256": "621ff3a642704cd94957616aa039f2701546f0acd55987aa433cfa9f00a1edb2",
-      "size": 1362479
+      "path": "assets/incendiary_grenade-2818r531.glb.b64.txt",
+      "sha256": "16d09dcd5463304b7954321765c7821a7d370f527bc797ea678ffd203af3023e",
+      "size": 34187
     },
     {
-      "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb",
-      "sha256": "787a20b739a1d76a11652c171e5a5b6166913209be072dee51b442230a18fd3b",
-      "size": 121708
+      "path": "assets/index-ez5c5ec1.js",
+      "sha256": "93402c9645f4bc87b8f86fc14c2b3aed5ecb45c67f209b9bb085840864565683",
+      "size": 1454369
     },
     {
-      "path": "assets/integrally_suppressed_smg-k14xp1fd.glb",
-      "sha256": "f09bc35d398b39150d61937894dd48623587b0d1ba0f0227cdf4a51a191b8097",
-      "size": 68308
+      "path": "assets/index-yz2gmtqe.css",
+      "sha256": "ebab4c202b2674b97e90557a5a44b042ca98d8e32259f909ef91230f929fecec",
+      "size": 76576
     },
     {
-      "path": "assets/intro-00-vbv33cxp.mp3",
-      "sha256": "97c4addacdfe32812a838fdc69c036f2efc2550c55343a8b46c84059e265ffda",
-      "size": 61263
+      "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
+      "sha256": "70d68377687b2046a38d5ec2e2e3826731724964e81b9795b403f795612c0188",
+      "size": 163903
     },
     {
-      "path": "assets/intro-01-ttpp6j0a.mp3",
-      "sha256": "8f279c0a5360aefe4c7910b4f802b19d493b8cd869e5669e2a5ed4e9767f2a06",
-      "size": 191727
+      "path": "assets/integrally_suppressed_smg-k14xp1fd.glb.b64.txt",
+      "sha256": "b83edf9e022c972e2b3f2650355270760499b8863d0ca9a84b360db0ef897b08",
+      "size": 91991
     },
     {
-      "path": "assets/intro-02-dy8hx50f.mp3",
-      "sha256": "8c5b68a21fb64d00a7e16831ad6d97b86d36f579c2eaa3f50c8e1f3345214dca",
-      "size": 39375
+      "path": "assets/intro-00-vbv33cxp.mp3.b64.txt",
+      "sha256": "20779102f01c2a2481328422cf86609e59c14fe0c26f6a7d5945abe1dbb64c6e",
+      "size": 82501
     },
     {
-      "path": "assets/intro-03-wdj0xr58.mp3",
-      "sha256": "ca3e627a051361af356e3bf610a24c32766249711fe02b1ce0a5e2d60e269c72",
-      "size": 183087
+      "path": "assets/intro-01-ttpp6j0a.mp3.b64.txt",
+      "sha256": "6923ae4ddb77835ecd022dab584bbe43b4bcddd51d14b07bb6c527b190deb9eb",
+      "size": 258193
     },
     {
-      "path": "assets/intro-04-pg6k7gc4.mp3",
-      "sha256": "b420c9f177e23cd40eb79b4365e6bff5efbe1edef799e2361db7b2908b805f0f",
-      "size": 47439
+      "path": "assets/intro-02-dy8hx50f.mp3.b64.txt",
+      "sha256": "a2ac9a466cb6c65737855c64cf19384c9c6b48c996b2b44ff53f8cc01d434ec3",
+      "size": 53026
     },
     {
-      "path": "assets/intro-05-fw3682x6.mp3",
-      "sha256": "ae652455d075caf697ddf05ea5e7183367bcc0925859a10b7d9ab01a9b5a81e3",
-      "size": 91215
+      "path": "assets/intro-03-wdj0xr58.mp3.b64.txt",
+      "sha256": "56d4c27f94f8814379ce04228c389e1de22c47e499749b03bb9d5620967244d4",
+      "size": 246558
     },
     {
-      "path": "assets/intro-06-63c72g9b.mp3",
-      "sha256": "7a409732a74f56f816d6a88a2cdc5795639888a0e3c007ed3866641a518fcd6a",
-      "size": 44271
+      "path": "assets/intro-04-pg6k7gc4.mp3.b64.txt",
+      "sha256": "8866dd5d6c2c21a09d652cc8a008ea9f2fc4e24fc6e895020d56f184a71693c4",
+      "size": 63885
     },
     {
-      "path": "assets/intro-07-vfs68sxc.mp3",
-      "sha256": "b478080f576671d604a85a3acfeb3e86edc26456dbd9ecb4d1ebc7345498be25",
-      "size": 44271
+      "path": "assets/intro-05-fw3682x6.mp3.b64.txt",
+      "sha256": "db2171c1fd54062d5c6ca0c51e80644df877c3b47ba6532dba3aefbdeec5159c",
+      "size": 122837
     },
     {
-      "path": "assets/intro-08-9br60e11.mp3",
-      "sha256": "7aed8f4b6b26c2e00c755cf34de91c96d86db6f46d594102406304a54b348427",
-      "size": 108783
+      "path": "assets/intro-06-63c72g9b.mp3.b64.txt",
+      "sha256": "6f4149712f724c27ee52a4b7045eb830dd7b3faffdd7dd91683f90706fd80115",
+      "size": 59619
     },
     {
-      "path": "assets/intro-09-0jj6dch1.mp3",
-      "sha256": "75164196e394664c8b0ae76170f6a82b66cf898f66325c38396973a2cf59a8f5",
-      "size": 60975
+      "path": "assets/intro-07-vfs68sxc.mp3.b64.txt",
+      "sha256": "5f65bb4ab781eede88e63ae1020395371def3372266c09f4bb49ec34218a29df",
+      "size": 59619
     },
     {
-      "path": "assets/intro-10-v731pcx6.mp3",
-      "sha256": "6e782903b2849927461f0146794b87d5b90ce2c1b41413887d6f52c33fa9a6ff",
-      "size": 77967
+      "path": "assets/intro-08-9br60e11.mp3.b64.txt",
+      "sha256": "1169386a06a262032e3787407a2b7031c7b84bd53619d7eb2ad58c2fea6e2993",
+      "size": 146495
     },
     {
-      "path": "assets/intro-11-mtqmcswr.mp3",
-      "sha256": "083ec905f5014d582f92ee7e2870b7a3a83cf118fb6e898dfb197cf2cc6862e5",
-      "size": 21807
+      "path": "assets/intro-09-0jj6dch1.mp3.b64.txt",
+      "sha256": "1abbe416549ba4b553c557cc70a68eb08b48dd4d7a8aa250e647b88252592775",
+      "size": 82114
     },
     {
-      "path": "assets/intro-12-aekynpsh.mp3",
-      "sha256": "4ec38d042439b2c47ca7057f5cde9e6c43907182301e6683c54511de1f822bd9",
-      "size": 34767
+      "path": "assets/intro-10-v731pcx6.mp3.b64.txt",
+      "sha256": "b875edd83ff4de596802b97d8d0866e02b87d6be338cea0535748283e38a86b9",
+      "size": 104996
     },
     {
-      "path": "assets/intro-13-69pacjra.mp3",
-      "sha256": "7b6e282ae4b5443082c5ad0acc76b027f776d024d4417460ae1caac949aac5e4",
-      "size": 48879
+      "path": "assets/intro-11-mtqmcswr.mp3.b64.txt",
+      "sha256": "1ae66ce5ade44e106d0be310c3bf8e23a5babfc71069e9c93d53a9115e36e268",
+      "size": 29367
     },
     {
-      "path": "assets/intro-15-qhrenjx3.mp3",
-      "sha256": "4ffe30a9bb04da498a8134728ae100608d5193920e6291ac1f530251ad2e32e3",
-      "size": 63855
+      "path": "assets/intro-12-aekynpsh.mp3.b64.txt",
+      "sha256": "3442d810b116a50ddb07e264e2867130ca2925a13f926f4e3dbbf2511130c511",
+      "size": 46820
     },
     {
-      "path": "assets/intro-16-49wxa0wq.mp3",
-      "sha256": "42be7662df96c543bd5ab25b8528c6ee5b354464a959b94803b8b95f36ef3de3",
-      "size": 75375
+      "path": "assets/intro-13-69pacjra.mp3.b64.txt",
+      "sha256": "5d0dde2e6894bbec1930fa79b1c2194ff963091a25a7408fdde106d20fdc862d",
+      "size": 65824
     },
     {
-      "path": "assets/intro-17-5nz6c583.mp3",
-      "sha256": "88fdbeabd512a0c31c0a5fa0c3b6efc63a289b5f2eb802717a3faa0c739b0f8e",
-      "size": 93231
+      "path": "assets/intro-15-qhrenjx3.mp3.b64.txt",
+      "sha256": "fb4fe6d64bac1aa8294807d3f2fdecac417b70ebe839ba6a6c41fcd134fc771b",
+      "size": 85992
     },
     {
-      "path": "assets/intro-18-yp78ed2e.mp3",
-      "sha256": "8d5a7f049495d213b7fb84124f4643ed3f87ebb0c2a23ebb65d2aee330f5375b",
-      "size": 123471
+      "path": "assets/intro-16-49wxa0wq.mp3.b64.txt",
+      "sha256": "8470055cb376bdb10e2616c0076b74e1fe1bd8788a08a4c5d5f657cc24e36191",
+      "size": 101506
     },
     {
-      "path": "assets/intro-19-00f2w869.mp3",
-      "sha256": "9345003a4813042e8f778f6f166f8cdff0da23ff92987d69d4a446d34dae5e73",
-      "size": 25839
+      "path": "assets/intro-17-5nz6c583.mp3.b64.txt",
+      "sha256": "97ac4600d645b91f5684004cbe216980947da9afc99743aaba8ab147d8a4ac9d",
+      "size": 125552
     },
     {
-      "path": "assets/intro-20-3tg5e9ws.mp3",
-      "sha256": "fafa6bd19a5d1e200f275982187ce0ecb726ad657f120496e5e088bb67efdeb1",
-      "size": 24111
+      "path": "assets/intro-18-yp78ed2e.mp3.b64.txt",
+      "sha256": "8ec2b82dac5a44546840514d96ce8c4eaf9d41ab7ab93dda583435d17d070155",
+      "size": 166275
     },
     {
-      "path": "assets/intro-21-zbcrrrxe.mp3",
-      "sha256": "b25d146a64567def9f6de7a9f3e524fbdc7e3e32ecf0010071c5f94d629239fe",
-      "size": 33039
+      "path": "assets/intro-19-00f2w869.mp3.b64.txt",
+      "sha256": "82cca49126cbc7507d0561af4fdd68dfe7235e8f1c1c640a29ca519d51c0ed56",
+      "size": 34797
     },
     {
-      "path": "assets/intro-22-9dgs6b3q.mp3",
-      "sha256": "78bb6fe3085d1c26cf66e0dfef6833afc9b6791df39ab8eee5ce512ed4cf4f81",
-      "size": 35919
+      "path": "assets/intro-20-3tg5e9ws.mp3.b64.txt",
+      "sha256": "d51b7f4c3314a4e40582cf516c35835f297eb25b2bb43884ffb0c45da5f708a6",
+      "size": 32470
     },
     {
-      "path": "assets/intro-23-hvtq6ja3.mp3",
-      "sha256": "bf5203d44991cd63b8582083d469054e27f987ee82d9751605db4ff1ba905dea",
-      "size": 76527
+      "path": "assets/intro-21-zbcrrrxe.mp3.b64.txt",
+      "sha256": "d9cba7348900435edeb0ea2ddc9a1062213f15964fc80993e0380f9589977d0a",
+      "size": 44493
     },
     {
-      "path": "assets/intro-24-36r7m99e.mp3",
-      "sha256": "98ebf6d21e4ae8a4e53f9cca7fa9aff2e0e2a087386d576d4029f1ed7399acce",
-      "size": 62991
+      "path": "assets/intro-22-9dgs6b3q.mp3.b64.txt",
+      "sha256": "7322bf4212b3d4fe9e6a77be2f32f19d9400f389b9d3972da2c6e41d097e6e8a",
+      "size": 48371
     },
     {
-      "path": "assets/intro-25-30pt998s.mp3",
-      "sha256": "3941f56df373fec1312e3066944cf7242d81289975cab003c6b4da1820cbe697",
-      "size": 73935
+      "path": "assets/intro-23-hvtq6ja3.mp3.b64.txt",
+      "sha256": "ca85a2c943ec70bcdf83032f39dc0691a47218b89b4684e15c2c38d963d1a75d",
+      "size": 103057
     },
     {
-      "path": "assets/intro-26-jmwtd7w0.mp3",
-      "sha256": "bada8815ae8a2574151a9764417cde218abd54baf771631424e2c708cb151525",
-      "size": 28143
+      "path": "assets/intro-24-36r7m99e.mp3.b64.txt",
+      "sha256": "abe7e6de069ba3ca516b7126393787b25303c14f7a2f98eeb0286ef5f95723f9",
+      "size": 84828
     },
     {
-      "path": "assets/intro-27-yzv8gscj.mp3",
-      "sha256": "e84e2430eeb919ace729289d4da26c1133f751bbc1301b145f29e8b57a15c8e7",
-      "size": 22959
+      "path": "assets/intro-25-30pt998s.mp3.b64.txt",
+      "sha256": "25ec0b595103b5679d8ad2334eeb2874492d0ef9e87e56c2e141e533f73d4991",
+      "size": 99566
     },
     {
-      "path": "assets/intro-28-89gfqk8x.mp3",
-      "sha256": "cc8c328e926ffd69c26d0cb061e28f94d02d3f94ef7c4bdd21d8bd97a83fb50e",
-      "size": 82287
+      "path": "assets/intro-26-jmwtd7w0.mp3.b64.txt",
+      "sha256": "08ca7793a33765805defb0c8ff62d78e1f7c6b6990788de56c0858c4b4a7c2be",
+      "size": 37900
     },
     {
-      "path": "assets/intro-29-bkccnr9g.mp3",
-      "sha256": "6f3e5c7fff291a01ae266ec2cac0de3a8b04f54536c4491a6dc4e22964813ea2",
-      "size": 44271
+      "path": "assets/intro-27-yzv8gscj.mp3.b64.txt",
+      "sha256": "71d3776c19c4167b663e60017d9c3a0674866eaa9958c4b2191d6496e36c7fb5",
+      "size": 30919
     },
     {
-      "path": "assets/intro-30-nx12dz72.mp3",
-      "sha256": "54899f6da306d9b850cb29ffc5a78c83f4033cd7352f6affad49d8824e86fb9e",
-      "size": 83727
+      "path": "assets/intro-28-89gfqk8x.mp3.b64.txt",
+      "sha256": "669a8a8933e998f7dcf1b699af0d140922715f686454bd94151f879ba47483e6",
+      "size": 110814
     },
     {
-      "path": "assets/intro-32-8ztgzk07.mp3",
-      "sha256": "898d07e3830a617b696f58fff57ab6dab232faa4becc4c396bb3dc7886b918e5",
-      "size": 79695
+      "path": "assets/intro-29-bkccnr9g.mp3.b64.txt",
+      "sha256": "08729818bb6a5a4b4a892f3fe72cf073056c9bcf7380b646e724a35c55d3dbbb",
+      "size": 59619
     },
     {
-      "path": "assets/intro-33-p19n8qwb.mp3",
-      "sha256": "ed35d9511c6319c8383a30ae414b5a3bd32cef55313ae45c06549c6be1ce8062",
-      "size": 126063
+      "path": "assets/intro-30-nx12dz72.mp3.b64.txt",
+      "sha256": "c9a2c4315f38cd545e84822c36821f015ae2af274c6b7e8d7f9c974fd9c93cf0",
+      "size": 112753
     },
     {
-      "path": "assets/intro-34-xktmdahp.mp3",
-      "sha256": "72bb3728afd5de1fd2df475d35e2d244d21e6840c51fe36b9ff86a7d3fac1c44",
-      "size": 54639
+      "path": "assets/intro-32-8ztgzk07.mp3.b64.txt",
+      "sha256": "3a074c73a2d160bc4fcebc06d8deec518eec592c0573e74c3b5f9480fd016c2f",
+      "size": 107323
     },
     {
-      "path": "assets/intro-35-jmv7vywj.mp3",
-      "sha256": "9819b68d549590ba1046a448a8f498e64cf7bb78f15812f48d7b487988c3c127",
-      "size": 124911
+      "path": "assets/intro-33-p19n8qwb.mp3.b64.txt",
+      "sha256": "73a14b4247d8c0d718dc492a9c37968d13dbf5cfe6b0bd41765199b856318b2b",
+      "size": 169765
     },
     {
-      "path": "assets/intro-36-ztwzm5h3.mp3",
-      "sha256": "87ee3301331c42bd91542ae1780118e5d52973c1acf5bdaa90d5d0ab546a813c",
-      "size": 59247
+      "path": "assets/intro-34-xktmdahp.mp3.b64.txt",
+      "sha256": "8a4c04c1b00201b04eb6a032f1a4b5c8d8de27e6cde15102ef2b6e02be1c0bcc",
+      "size": 73581
     },
     {
-      "path": "assets/intro-37-m4vgqbtm.mp3",
-      "sha256": "52a4b1e7be3e41b8b6230f726ebbdfaf5bc1fac6f7da214267fe2b1bd28328f3",
-      "size": 20367
+      "path": "assets/intro-35-jmv7vywj.mp3.b64.txt",
+      "sha256": "d271ee4dac5fa61c9e3ca387537b6ba72387d9b4830168ae9dd02dc43e1eae04",
+      "size": 168214
     },
     {
-      "path": "assets/intro-38-f69444ny.mp3",
-      "sha256": "82d3ee6b63d6aa139401170e7f58b631c703ddd5cd8ff28e26b216448075f0c6",
-      "size": 86319
+      "path": "assets/intro-36-ztwzm5h3.mp3.b64.txt",
+      "sha256": "5a7966db13a8253436e58d3a221866c97bae2b5ce3456183ba5d70dcdf6f930b",
+      "size": 79786
     },
     {
-      "path": "assets/intro-39-etm1cnmd.mp3",
-      "sha256": "c29fc14f81e8c9c2f6a9d7d77b82933747925149e0cd84d4dd2e69cc3066eead",
-      "size": 62415
+      "path": "assets/intro-37-m4vgqbtm.mp3.b64.txt",
+      "sha256": "9e845cb118707d035a1023e2dc0cc48d31e62c3ec190821ff92a40a42b4b7ecf",
+      "size": 27428
     },
     {
-      "path": "assets/intro-40-xfr1vgz8.mp3",
-      "sha256": "2dd8a2258e2671b9b12b85f6f43355282309f6a60f4fa7865db2ae657e64e822",
-      "size": 82863
+      "path": "assets/intro-38-f69444ny.mp3.b64.txt",
+      "sha256": "a32d88bcb7ca85f615d4b96cc1ea645f7ace9ef9ad9850741a1b753940528ebd",
+      "size": 116243
     },
     {
-      "path": "assets/intro-41-0mdg3k5h.mp3",
-      "sha256": "58d3b55e3484036324de36a6dd6ce8f8395f048f3b54d49849809e92ea147698",
-      "size": 77103
+      "path": "assets/intro-39-etm1cnmd.mp3.b64.txt",
+      "sha256": "e09704e187ac98d53fc9622fa87ac29d6db80afcbc3a51292a7c0484d5df41bf",
+      "size": 84053
     },
     {
-      "path": "assets/intro-42-w7ae7x0r.mp3",
-      "sha256": "48ef14133feebed4b92c76785285c885855b6c1a413fd8a5c26e6eb523b5687a",
-      "size": 119727
+      "path": "assets/intro-40-xfr1vgz8.mp3.b64.txt",
+      "sha256": "b56b58579019b3258210be7a5493ff5758f4f97370d40e525acb9bc5d415d5f1",
+      "size": 111589
     },
     {
-      "path": "assets/laser_module-m6d27dmp.glb",
-      "sha256": "acc218ffc36ad66fbef5feaaa22b434bb4e4df1fd0dd89a144809f36c6a5c94f",
-      "size": 18112
+      "path": "assets/intro-41-0mdg3k5h.mp3.b64.txt",
+      "sha256": "699ea1264cefed84f0ba2b4c7ad4101af9e0231c05a03ef499a08c2f8281a20f",
+      "size": 103833
     },
     {
-      "path": "assets/lever_action_rifle-4eb0fade.glb",
-      "sha256": "13259a54f2f854892e2d18bc74fe80d041058edd0bfc2f177b0da9033295680c",
-      "size": 93620
+      "path": "assets/intro-42-w7ae7x0r.mp3.b64.txt",
+      "sha256": "fe954f5538ca29cbdadfd8b551557d78574049ca89896e9b01913fb720f3de53",
+      "size": 161233
     },
     {
-      "path": "assets/light_and_laser_unit-928tdd3a.glb",
-      "sha256": "afd76b76f35e5c19acb0a373b4fa71007272e66bdfc867e0227bd4b1ac57edab",
-      "size": 18680
+      "path": "assets/laser_module-m6d27dmp.glb.b64.txt",
+      "sha256": "c073c3cabb3eb7a55940247ea36ef74c41960f5c55028d40574706da25f35374",
+      "size": 24394
     },
     {
-      "path": "assets/lis-h6je1wc3.glb",
-      "sha256": "2a383ac24018b3f14a4cbf20d0c2d7810c54618d76b80383bd7d2d4819eddbb8",
-      "size": 877560
+      "path": "assets/lever_action_rifle-4eb0fade.glb.b64.txt",
+      "sha256": "3f05fa83e1057f9e8dd3efdc1c07bf13e84b8a56261b20d7528a89c2c8611dcb",
+      "size": 126077
     },
     {
-      "path": "assets/long_barrel_rifle-703zwzkd.glb",
-      "sha256": "2c25fcd2341afd66f626508d3be4209230f4fe1606e3862e47ebbb011c61af6f",
-      "size": 121224
+      "path": "assets/light_and_laser_unit-928tdd3a.glb.b64.txt",
+      "sha256": "20b05fc2bd3cbcfc85ec150a830e509e03897dfef5e81e0a28e01a8402229671",
+      "size": 25158
     },
     {
-      "path": "assets/long_slide_pistol-8j1y53jc.glb",
-      "sha256": "12b238b0887bd494c62a45a354cfe559ed3f78065cb34f04c0c5f5515c5b45b1",
-      "size": 48888
+      "path": "assets/lis-h6je1wc3.glb.b64.txt",
+      "sha256": "75ec96b06da1ef9c05fce494e2cc73087472f3f623b92ec7978ed6851ba13552",
+      "size": 1181781
     },
     {
-      "path": "assets/machete-cytc1095.glb",
-      "sha256": "4536c20c53a7ada8531d155649e5ca284d76af147d20540836146252a59493d1",
-      "size": 23456
+      "path": "assets/long_barrel_rifle-703zwzkd.glb.b64.txt",
+      "sha256": "9f05b29d3e51f6c9240a5b0e49a5f456a80737f22705d65da0d0dfe96e4833ca",
+      "size": 163249
     },
     {
-      "path": "assets/machine_pistol-5az89c8e.glb",
-      "sha256": "39bab65aa3ff586580f2ead1d0a51eafd4dc004917372e3e0c7df66662c137c9",
-      "size": 51156
+      "path": "assets/long_slide_pistol-8j1y53jc.glb.b64.txt",
+      "sha256": "bc5d91d8570f1b493f092494044979b68bc88970774d5d15620c45b77b3834ee",
+      "size": 65836
     },
     {
-      "path": "assets/magazine_fed_shotgun-3bmgzcaz.glb",
-      "sha256": "84b6bffa6a780258d88346c9c76b9da0c0994a080f5fc23e0774dba9d787b90d",
-      "size": 133076
+      "path": "assets/machete-cytc1095.glb.b64.txt",
+      "sha256": "df2d2422b49c69ba2015540438cf73bf6ba7388ee4cc76f26538605181696f55",
+      "size": 31589
     },
     {
-      "path": "assets/magnum_revolver-ysq0tqqa.glb",
-      "sha256": "aeb1466e2f02d5147dd1c305d1d550405624739a89a602fdad0855699814b4ad",
-      "size": 47408
+      "path": "assets/machine_pistol-5az89c8e.glb.b64.txt",
+      "sha256": "7b83bb6f757d7d64f1ca0a4c49f2e05c4467a6d91faec2d102344d65d9e8d3e2",
+      "size": 68891
     },
     {
-      "path": "assets/marksman_rifle-rc0s02pe.glb",
-      "sha256": "2de4791c21e6c3c6b92168b4532a9a61b0eaee53550314e6f34a7f0706be7ed5",
-      "size": 114964
+      "path": "assets/magazine_fed_shotgun-3bmgzcaz.glb.b64.txt",
+      "sha256": "0bc364781da8f2dc929c12a5ddebc14290b0627e4b6f04923ff800f6af38546e",
+      "size": 179211
     },
     {
-      "path": "assets/matt-s0v0h0g1.glb",
-      "sha256": "bf4b61665f222f272f8b3847031ba789bcba0d5a782333f8dd706aa3d4e0e72c",
-      "size": 821236
+      "path": "assets/magnum_revolver-ysq0tqqa.glb.b64.txt",
+      "sha256": "a88d5d1c6154a1ee139e34d89739d722a8f2f3715d0bc135dd078171e24de03e",
+      "size": 63845
     },
     {
-      "path": "assets/melee_wall_rack-8fe7xbev.glb",
-      "sha256": "837f2432ded61032246608e59191b9fa9fcecdf22078d0ccfdb92ed367355b8b",
-      "size": 60232
+      "path": "assets/marksman_rifle-rc0s02pe.glb.b64.txt",
+      "sha256": "9cc9adb0d2613d9354f7320c3373a60e8ec5b86fb879687376cf9b464769a8fb",
+      "size": 154821
     },
     {
-      "path": "assets/mounted_twin_machine_gun-6pks06xe.glb",
-      "sha256": "af84206ea09890d115a1213fd346405dc739e662cacf6940ef10466bfa86c003",
-      "size": 134272
+      "path": "assets/matt-s0v0h0g1.glb.b64.txt",
+      "sha256": "c2bfe500b9344fc15f83ef26b0d1c071a6007f54eab39c431e4ad32aad182bab",
+      "size": 1105934
     },
     {
-      "path": "assets/muzzle_brake-cx17n91r.glb",
-      "sha256": "36506aeec25b7ec1267f2ff99210283f435e27fadfec95469e43cd2255551634",
-      "size": 18688
+      "path": "assets/melee_wall_rack-8fe7xbev.glb.b64.txt",
+      "sha256": "c1a95191db1f34badf1009c9113966f1f4af1e310bfaba50909d72281f1b7434",
+      "size": 81116
     },
     {
-      "path": "assets/nailed_bat-15xmamvs.glb",
-      "sha256": "5c3e2b7187131a6fbaa350dc32f01278185de33d9e91332c2cca6455736862a7",
-      "size": 60036
+      "path": "assets/mounted_twin_machine_gun-6pks06xe.glb.b64.txt",
+      "sha256": "9ec4d8a3d584fbf571e4da6424191d6c156b5288fb24d471db15150d15b62522",
+      "size": 180823
     },
     {
-      "path": "assets/night_vision_sight-51mnx73h.glb",
-      "sha256": "cf0dec142168dfa9da923d2fefdc96430f016a845796090de8e78dfbc313c35e",
-      "size": 54748
+      "path": "assets/muzzle_brake-cx17n91r.glb.b64.txt",
+      "sha256": "1eddbe751200cee86aec9cf8881050631d4f79d9ee6af1188f4979e22b001adf",
+      "size": 25170
     },
     {
-      "path": "assets/office_clerk-my2cdn1x.glb",
-      "sha256": "c941b0353af98e3e34af089686857533250298400efe4bd7cc0dd21bbbee4072",
-      "size": 1392280
+      "path": "assets/nailed_bat-15xmamvs.glb.b64.txt",
+      "sha256": "d02b518b132634922403553c33b9d36e026eb6aa9e9422b4a6cb7f48b0077669",
+      "size": 80849
     },
     {
-      "path": "assets/over_and_under_shotgun-tqg6mzvz.glb",
-      "sha256": "6ea4bf032dc5c44a9f30c8255ad5c0c65750dde49ee2a78647c7648d832cc420",
-      "size": 91112
+      "path": "assets/night_vision_sight-51mnx73h.glb.b64.txt",
+      "sha256": "9e372e8e88d02c7998d4f1ec6dbb0d52a08d50971d36417f9123ec04f330f3b8",
+      "size": 73731
     },
     {
-      "path": "assets/overalls-79tra7jg.glb",
-      "sha256": "5c3b918f1f45ab3a2be2d550a1e207fea2152f7e138056cc83558c6d27932345",
-      "size": 1013560
+      "path": "assets/office_clerk-my2cdn1x.glb.b64.txt",
+      "sha256": "fe231e3667d7795de0041f657876711e5e689d663173430d298fa6ddb175532f",
+      "size": 1874940
     },
     {
-      "path": "assets/paw0-0wy7wzx4.mp3",
-      "sha256": "24b3a1ca926744f1ac51feb66568b13ca0e752fa77bd7dc70a8fe730342ed7d2",
-      "size": 24687
+      "path": "assets/over_and_under_shotgun-tqg6mzvz.glb.b64.txt",
+      "sha256": "6902f9c961b295d934a6e6cbc8d5df5753ed9e347de36540cb477062a589a139",
+      "size": 122699
     },
     {
-      "path": "assets/paw1-pba8zb74.mp3",
-      "sha256": "99019562d0d4d3e0d591a70f6196a66c188d0cc0954e7a92bfca91fbb1b1ad73",
-      "size": 113103
+      "path": "assets/overalls-79tra7jg.glb.b64.txt",
+      "sha256": "6d41cd83c5976d112faf4e780e83413e28ba8a1a0f333f524a02d413704d6174",
+      "size": 1364931
     },
     {
-      "path": "assets/paw2-pqfkdwb8.mp3",
-      "sha256": "29cd57c5711c77ce8bbc0b258782961a27bb138a381e00139d9de382ad754202",
-      "size": 79119
+      "path": "assets/paw0-0wy7wzx4.mp3.b64.txt",
+      "sha256": "943a1237ed50d6cce6e72775c74096ae6617849f4bb02f02444034605557e0fd",
+      "size": 33246
     },
     {
-      "path": "assets/pdw_with_brace-n2ab4h9j.glb",
-      "sha256": "85a7c012b88bb37a0efcf5061d490b14144c6ef71c421dcd4df25b715a8ba742",
-      "size": 76384
+      "path": "assets/paw1-pba8zb74.mp3.b64.txt",
+      "sha256": "c15c43e5ca9077762eb06c5cdf14e0db23ffadb376c8accd12a093e7764da0fc",
+      "size": 152313
     },
     {
-      "path": "assets/pistol_ammunition_box-xscdz79b.glb",
-      "sha256": "b37d0c5987076413e2224f1aeb672ca370bfc4842e041e083824ca67ae931a93",
-      "size": 34552
+      "path": "assets/paw2-pqfkdwb8.mp3.b64.txt",
+      "sha256": "38e9b75ff944faf56d4e160c77d75866df57426ac3746578a1d85b4b8a469327",
+      "size": 106547
     },
     {
-      "path": "assets/pistol_case-9jrtx3fz.glb",
-      "sha256": "7205e15b316e2adb347f99ad4186c2cd5c3f82c8c0d8fc3a3f7c90118ebd39b3",
-      "size": 36524
+      "path": "assets/pdw_with_brace-n2ab4h9j.glb.b64.txt",
+      "sha256": "76fbc35f860984ae171ee79da094c3fea7e1e553bf4c04c0362b3f940f494cac",
+      "size": 102867
     },
     {
-      "path": "assets/pistol_magazine-jas34xx4.glb",
-      "sha256": "d0c834048f110ad16c6faf1da37351b771f7323a2b9a8dc3255efead96564324",
-      "size": 8428
+      "path": "assets/pistol_ammunition_box-xscdz79b.glb.b64.txt",
+      "sha256": "5ca05e3b5b25f69e515c3f9403d3ed90a3866ee4bbe73b6c7d5f2d3c24a6b45f",
+      "size": 46533
     },
     {
-      "path": "assets/pistol_pegboard-rmh2hcwm.glb",
-      "sha256": "d8e6e540ba18babbafe300f15d14c8874683a25681ed90b0488d42167130fcb2",
-      "size": 86204
+      "path": "assets/pistol_case-9jrtx3fz.glb.b64.txt",
+      "sha256": "69707977749f73ebfdba03675e73210cf8d3e7a0ab0e03c72066905a97e95207",
+      "size": 49188
     },
     {
-      "path": "assets/pistol_suppressor-yhmrxft2.glb",
-      "sha256": "0dfd92132132103a6734bfa4a8be89da97b1df1155b8eb958975cd9f0c00f80d",
-      "size": 33088
+      "path": "assets/pistol_magazine-jas34xx4.glb.b64.txt",
+      "sha256": "15507906e7c52943909f6d9e3febf593a755bea02c54b223f7a4e201dbc3bb1c",
+      "size": 11353
     },
     {
-      "path": "assets/piston_carbine-0c4z9hsy.glb",
-      "sha256": "65ab92b61b998b9fe4cdd4a8f7c18e0b21759435abc4e513fd875eba1890d872",
-      "size": 99204
+      "path": "assets/pistol_pegboard-rmh2hcwm.glb.b64.txt",
+      "sha256": "8dada4bf5186ee5a38a79f236901648b732daa394af9f7f00805af28f6bdc6b3",
+      "size": 116090
     },
     {
-      "path": "assets/prism_sight_3x-n51kd62r.glb",
-      "sha256": "5f28696706891cc189f7667bc78e845747d586c583f07d3c0a3668dd289d005a",
-      "size": 44124
+      "path": "assets/pistol_suppressor-yhmrxft2.glb.b64.txt",
+      "sha256": "5189df18f0e374fc15b1f47b0d2efd074e1247c03551cf9a739963793f93d1ab",
+      "size": 44562
     },
     {
-      "path": "assets/prop_barrel-8e32wkta.glb",
-      "sha256": "ce03e844dab36678441cbb86a76bd2da3983668300460f5e022516e963aeb22b",
-      "size": 41144
+      "path": "assets/piston_carbine-0c4z9hsy.glb.b64.txt",
+      "sha256": "a6474632c52ff32955e67d6a903b3d3a1c512ae5bdd3ca085c11c06eb1b4e7d7",
+      "size": 133595
     },
     {
-      "path": "assets/prop_blood_1-dga8375a.glb",
-      "sha256": "9227f7c710bc982f11ae91bffdadca151f1b8221d3cd1d3c4b33a5e0acf6ae55",
-      "size": 8680
+      "path": "assets/prism_sight_3x-n51kd62r.glb.b64.txt",
+      "sha256": "241b099b89e7a82beaed83e9ec77fc1c1ab5d610ac2de6abbcd128c64fc3542f",
+      "size": 59421
     },
     {
-      "path": "assets/prop_blood_2-kj545mct.glb",
-      "sha256": "66dc55aabaf638406e88bdaf44a806ed01c8e39319ff98f5c86fac5e51956075",
-      "size": 7288
+      "path": "assets/prop_barrel-8e32wkta.glb.b64.txt",
+      "sha256": "1c10d8fb0ca342e8184f21eebba5c692700204e0773d24b6dd10daf8bdc27033",
+      "size": 55409
     },
     {
-      "path": "assets/prop_blood_3-7q11etky.glb",
-      "sha256": "3fced68342502e68776c33773755025032bfabda73aacc22639edd99ad6df1af",
-      "size": 7492
-    },
-    {
-      "path": "assets/prop_chest-a2cgyd9t.glb",
-      "sha256": "42cdbaa021fb96059bba0cfe73a18afd2103b677e9d4a5d827761c2a5b8c5640",
-      "size": 148276
-    },
-    {
-      "path": "assets/prop_chest_special-sp7racqq.glb",
-      "sha256": "f0c7a8bfea56e51818a103cfe189989ac3d37ba643121948d4bf847e995c8430",
-      "size": 160556
-    },
-    {
-      "path": "assets/prop_cinderblock-yh6er07e.glb",
-      "sha256": "21c194c8755368ad40311a40ad635d1654919a3050354a060372100976f0950f",
-      "size": 18248
-    },
-    {
-      "path": "assets/prop_container_green-wdensjpg.glb",
-      "sha256": "2864b0a91a20c298c8b4bbf511b0125bec7b0f284ff247793f96d0cb11305765",
-      "size": 96064
-    },
-    {
-      "path": "assets/prop_container_red-whqnvf0k.glb",
-      "sha256": "1ff820d5efa3d7b7430fa60c3eb8c08f7c8fea5922a028458c38a89bcf489e31",
-      "size": 75744
-    },
-    {
-      "path": "assets/prop_couch-nwg7xjr0.glb",
-      "sha256": "1972ba130532d90e024d400234671604a88a6b490db9ac9b221877c2692f25e8",
-      "size": 119664
-    },
-    {
-      "path": "assets/prop_firehydrant-j7g9ngbe.glb",
-      "sha256": "14d5939dee739ad0658dc77182a9368ea7777ebede174058b5fd3de7436bdc24",
-      "size": 41712
-    },
-    {
-      "path": "assets/prop_pallet-j4dbeera.glb",
-      "sha256": "752fbbe4002718d009a2129fbd4627eac3e91a2aed558cca921bf642923f1ac0",
-      "size": 21636
-    },
-    {
-      "path": "assets/prop_pallet_broken-e03meca5.glb",
-      "sha256": "7570fe97cf49e85b69931527371ca3e132bdf64886a63207d0350d6d9a5640df",
-      "size": 19960
-    },
-    {
-      "path": "assets/prop_pipes-d6qrzcby.glb",
-      "sha256": "708f239f64250ccd5dc4ab01aeebeb6c8e8fe15edff2308f5f359e420b54a429",
-      "size": 55996
-    },
-    {
-      "path": "assets/prop_plasticbarrier-r19x7cak.glb",
-      "sha256": "bf5e840f66144210faaf427ed1da882ca14a815cf6f456cf66e5012c2310746b",
-      "size": 42508
-    },
-    {
-      "path": "assets/prop_streetlights-6jd2kpc3.glb",
-      "sha256": "8eebc1f1c671be4fb75c2a278f49a832ce1dbb39759997e4998fda4c87206d8b",
-      "size": 19324
-    },
-    {
-      "path": "assets/prop_townsign-6sp2dy61.glb",
-      "sha256": "03dc6100ccd63dcf832106253172ca7a00b4a621e13e27b3710d7a9e5193beed",
-      "size": 65200
-    },
-    {
-      "path": "assets/prop_trafficbarrier_1-63a5q0t9.glb",
-      "sha256": "b78b6e3663a2faaebbd94146e05c5119d74d1108251c399c1633737a6ea6922f",
-      "size": 40472
-    },
-    {
-      "path": "assets/prop_trafficbarrier_2-4rxhb0n0.glb",
-      "sha256": "d4432f93db4aa5ee9b48ab668ee25e29a75978a0ac6668bd5fd4ba234f10a41d",
-      "size": 22388
-    },
-    {
-      "path": "assets/prop_trafficcone_1-htca04xd.glb",
-      "sha256": "a5a1099304ebee5c1824c3e998ce900ffef6ff1c8d6b14a281a4736731154de7",
-      "size": 10280
-    },
-    {
-      "path": "assets/prop_trafficcone_2-mwh8c59d.glb",
-      "sha256": "e7b91e886284c5bd3de68b5c89ab851e5ad889ec62f201d0fd3b046267d927b1",
-      "size": 22008
-    },
-    {
-      "path": "assets/prop_trafficlight_1-0mv7veqw.glb",
-      "sha256": "ae3af8b5e1db9367ac95f3af18fffc834416371256a82879a85d5cbb50c3e3c5",
-      "size": 40860
-    },
-    {
-      "path": "assets/prop_trafficlight_2-ce5ay9xa.glb",
-      "sha256": "74dc3e06918d73cd1520e1513f729118a25714e14eb7ce1f08605929a3fad3fe",
-      "size": 59820
-    },
-    {
-      "path": "assets/prop_trashbag_1-5yjv60sd.glb",
-      "sha256": "dc63d6105869b7cad1db50b70db29bebd804d03bc8547b66d2cdb4334837416e",
-      "size": 39460
-    },
-    {
-      "path": "assets/prop_trashbag_2-214wwfjv.glb",
-      "sha256": "394bb2cfdd0cbca97bf308914940801d107ff07c3c16e5cf80cd086e5b616994",
-      "size": 76036
-    },
-    {
-      "path": "assets/prop_watertower-wrab4p13.glb",
-      "sha256": "44b59e39bfc23a2824b9b222086e1dd3ea9f3a4d87b9902cb1e22d2bbd6142a7",
-      "size": 59920
-    },
-    {
-      "path": "assets/prop_wheel-w4071b43.glb",
-      "sha256": "8f50c1a1648d5adf880916dd529054670d80502238eac12e94d6cd2d9b813d2c",
-      "size": 23176
-    },
-    {
-      "path": "assets/prop_wheels_stack-r5ttycqx.glb",
-      "sha256": "bdcd1cd7d7d3d6fc1d7575c9889dbcd2d99546ef505d90e8f52e81fb73b296b8",
-      "size": 65812
-    },
-    {
-      "path": "assets/pug-jz04ks0r.glb",
-      "sha256": "3af44a7f7485a62a946f591b8af85e9161ce5cc13a13777392f19b1913257335",
-      "size": 568276
-    },
-    {
-      "path": "assets/pump_shotgun-bgwxb1h4.glb",
-      "sha256": "6f3361c9219d38a9b7acea849f58ac33a155f8249d26d8741305a4c753860d4e",
-      "size": 130572
-    },
-    {
-      "path": "assets/ragged-mv6qseqp.glb",
-      "sha256": "a5ad025d647229092154bbea51638c8dd39eda1381938bf8160fa42f82fc252d",
-      "size": 1234340
-    },
-    {
-      "path": "assets/red_dress-ee3bjeyb.glb",
-      "sha256": "bc33f454d6d37b559ad265b9c440f25151ea34ffdd4f1c4388e70a13d013fa63",
-      "size": 1154132
-    },
-    {
-      "path": "assets/red_hoodie-bn1b5j1q.glb",
-      "sha256": "c89ac2a79cee30ed5430b05a618e3faae3fe82bffd3bae4302557195dbeabe05",
-      "size": 1382216
-    },
-    {
-      "path": "assets/reflex_sight-abqkppeq.glb",
-      "sha256": "87fe7da32ed5417ade040acfbd406da63440b623a1c3eaa1a9818db3dedbb9d3",
-      "size": 17292
-    },
-    {
-      "path": "assets/reunion0-8hb8yvjp.mp3",
-      "sha256": "763f132440e8640f6afe60273a7e296fe793b8e56539eeeda654da64aa69ba04",
-      "size": 26127
-    },
-    {
-      "path": "assets/reunion1-2cjf40ft.mp3",
-      "sha256": "4700db1010dfa5177d351da6030d460997176e5d956d902c9ad5367bac4f63e0",
-      "size": 18063
-    },
-    {
-      "path": "assets/reunion2-4nn7qd7w.mp3",
-      "sha256": "01ae96d01b248046d1af9cc7b520155997ab62a133752f1a427a232095f750f5",
-      "size": 129807
-    },
-    {
-      "path": "assets/reunion3-g7vd4kxs.mp3",
-      "sha256": "b42ae86d0c14335b83a18de783e82e6ad6c0967d9d281f5c71f5e64d372d58ac",
-      "size": 119727
-    },
-    {
-      "path": "assets/reunion4-5cnwqgxr.mp3",
-      "sha256": "6b763c3752c7c3845167893bced758f796b4f445730152b4d6a0e0b0abca9894",
-      "size": 68751
-    },
-    {
-      "path": "assets/revolving_grenade_launcher-sb5fdcka.glb",
-      "sha256": "d890fc8cbe09b8029368ef9b5e49cedbb950f02ab2e1ddf04d7d42489fc5186c",
-      "size": 98608
-    },
-    {
-      "path": "assets/rifle_ammunition_box-h6jk3dqg.glb",
-      "sha256": "32f8c4c8f61c7e940ed4d4906350f248228b9b39982f246b8b13de56435cdfbe",
-      "size": 34468
-    },
-    {
-      "path": "assets/rifle_case-9tw62j3t.glb",
-      "sha256": "afdb64224846cca57401c99e35f336041f6525fd37e3d8820f829d6cd5d773e4",
-      "size": 31236
-    },
-    {
-      "path": "assets/rifle_magazine-j8m3yk0k.glb",
-      "sha256": "90b85089519225389d6b99c540a57d94d0d81f76c02bb821a2bb7917ffc2bf4d",
+      "path": "assets/prop_blood_1-dga8375a.glb.b64.txt",
+      "sha256": "f1a54b778b6d712e319248171ec432d22abc51af4452bee0abba326e9ad9a444",
       "size": 11692
     },
     {
-      "path": "assets/rifle_scope_4x-gq8myty2.glb",
-      "sha256": "98e0b0d5d2912c37ea067b3dc2ec7a92edf19b4c9c6e815284ff4cacbdb71052",
-      "size": 44172
+      "path": "assets/prop_blood_2-kj545mct.glb.b64.txt",
+      "sha256": "e7f236a3eb9068574dd192f308ce6ef46b5ab2d6a52d31fbd0cb43926a800eed",
+      "size": 9818
     },
     {
-      "path": "assets/rifle_scope_8x-dy9df6mj.glb",
-      "sha256": "1b6599b800a2b6e7dbcb2b48fa03b7f9253d989dfbdacc3bff96c30801328c2a",
-      "size": 49976
+      "path": "assets/prop_blood_3-7q11etky.glb.b64.txt",
+      "sha256": "7c95ee098868a200727eedd809910f62f8c744ef1f0823677bd0cd1ad24df7d1",
+      "size": 10092
     },
     {
-      "path": "assets/rifle_suppressor-7n8cyg7k.glb",
-      "sha256": "713d691d83621b79f768a3831f8dd69b57d8273ad4b9380b37e1089cd2583fe4",
-      "size": 37220
+      "path": "assets/prop_chest-a2cgyd9t.glb.b64.txt",
+      "sha256": "d11593ac88eec34192c359d1b9bd22993e6e36a92386d1ecf9e41688ca3bf807",
+      "size": 199682
     },
     {
-      "path": "assets/rotary_machine_gun-0wxcx6ef.glb",
-      "sha256": "f19330ca30d0fd673b37b6eecaaceecefec311f709a3fb2380a74ba1716b3602",
-      "size": 189620
+      "path": "assets/prop_chest_special-sp7racqq.glb.b64.txt",
+      "sha256": "a5de66dfc7b2c4eb035d5064385aca0ccdcc3f53c22b9f4d2ad7d0acd8594ba1",
+      "size": 216217
     },
     {
-      "path": "assets/rotten_suit-s5k1jhjx.glb",
-      "sha256": "66e25214457288f522e0d5d0526702f5f772306d5e195682c0adc8b2afe6e023",
-      "size": 953696
+      "path": "assets/prop_cinderblock-yh6er07e.glb.b64.txt",
+      "sha256": "349f01d1117748b66b4e647f8567460893c4120d000bb0c9c84babaa69bc0d4e",
+      "size": 24576
     },
     {
-      "path": "assets/runner-9haxfhf1.glb",
-      "sha256": "61c73bffe7dfec3721a520479fb2220d433d5c9c9290ee00700373476a4bf5ad",
-      "size": 1043152
+      "path": "assets/prop_container_green-wdensjpg.glb.b64.txt",
+      "sha256": "ea386dd86f787fcddeecd3c05eb23342a8e699437e62909289ddd78d5030e92e",
+      "size": 129369
     },
     {
-      "path": "assets/sam-heztanbt.glb",
-      "sha256": "8f92ed46af3b6b87a5d0a1738212ee9720b8ad4693fab0003b8638158581808e",
-      "size": 887412
+      "path": "assets/prop_container_red-whqnvf0k.glb.b64.txt",
+      "sha256": "4625a2d1bf998db064252b44650f433769825a79ab8935eceaf0b97e48c4a655",
+      "size": 102002
     },
     {
-      "path": "assets/sawn_off_shotgun-dg4myfn5.glb",
-      "sha256": "bda158bc8f7cae6821c71592b739863a9cda67203590b5a4ec9b598c15fd64e6",
-      "size": 86824
+      "path": "assets/prop_couch-nwg7xjr0.glb.b64.txt",
+      "sha256": "05a4377668bf3c144422c0ea662a774fef70a578f2d74292fa29c6bec21f9aa5",
+      "size": 161148
     },
     {
-      "path": "assets/semi_auto_marksman_rifle-6rzfawp7.glb",
-      "sha256": "18ccc043780c0e1182a40d83421ba75899b9d845e94dfe5154423a7472838c6e",
-      "size": 109052
+      "path": "assets/prop_firehydrant-j7g9ngbe.glb.b64.txt",
+      "sha256": "83f03b164a569b79957d851af48146ce243775dbbffeec443664211f653f564a",
+      "size": 56173
     },
     {
-      "path": "assets/semi_automatic_shotgun-z6skb11a.glb",
-      "sha256": "6bfe4fab1fb5cd6429702ccf9c52acdc3092500f68a2faa5592edf5e2cbce24d",
-      "size": 96364
+      "path": "assets/prop_pallet-j4dbeera.glb.b64.txt",
+      "sha256": "cedef8d540f2ca67f0c23da6ffa71755e263ce81510c3ec3b080f4af88b121e3",
+      "size": 29137
     },
     {
-      "path": "assets/service_pistol-cpespzjj.glb",
-      "sha256": "d591c387225235ee27a5f37fe58c55e00d93f16caccd734849e92c291ebeb5d8",
-      "size": 44172
+      "path": "assets/prop_pallet_broken-e03meca5.glb.b64.txt",
+      "sha256": "036002eac3ae08343bea1e05b8478aadede1f831b2f0136ee40f3a8a7e4c7b79",
+      "size": 26883
     },
     {
-      "path": "assets/service_revolver-qfxs0qbg.glb",
-      "sha256": "93e6ee77956c907fa19bcfbd4ee29dd4f2d740c0366641a69dad3dc5d7e3f365",
-      "size": 43652
+      "path": "assets/prop_pipes-d6qrzcby.glb.b64.txt",
+      "sha256": "3509c6a53f4026bc447f9bfb45bf1efd534ce033ea13fab80cbae8244527db72",
+      "size": 75411
     },
     {
-      "path": "assets/shaun-gs3fvd2n.glb",
-      "sha256": "2050f282728fce04a29a772c6d5f845e32f132ad15e330c63b09d6dd2c0cf9f1",
-      "size": 969220
+      "path": "assets/prop_plasticbarrier-r19x7cak.glb.b64.txt",
+      "sha256": "29c21d028eb93054935637cb33d29d313e643a5420f16dd5f2d88dfa5823d502",
+      "size": 57247
     },
     {
-      "path": "assets/short_carbine-zzewcf88.glb",
-      "sha256": "2541cc20280ff493e7e553985f59faec1ffb2dced93bac87424cdd13c0419ddc",
-      "size": 89760
+      "path": "assets/prop_streetlights-6jd2kpc3.glb.b64.txt",
+      "sha256": "5b9ab528bc4ba424a39b8ec3f27d934c658bcec2229ac8df5f24df4953dfe364",
+      "size": 26026
     },
     {
-      "path": "assets/shotgun_ammunition_box-zvm25v9h.glb",
-      "sha256": "740b286c494efc0add7488cc96d7e0c71f38accd14a2aa6a497f236ea2130a72",
-      "size": 42248
+      "path": "assets/prop_townsign-6sp2dy61.glb.b64.txt",
+      "sha256": "1d989cc17641f9cf3aa12b4d57aae20dbf9583a6a62ed4ec0cd24e75e3e63158",
+      "size": 87806
     },
     {
-      "path": "assets/shotgun_tube_extension-7zy0qrv6.glb",
-      "sha256": "aa853082f269d34a15dd77b3c75cf6730cd99db726619aef6bec02bb8b4cc57c",
-      "size": 15116
+      "path": "assets/prop_trafficbarrier_1-63a5q0t9.glb.b64.txt",
+      "sha256": "263ac238cd75e38800f4f6d6164941b726c22bedecd6321b4dd5856f0781f0c1",
+      "size": 54504
     },
     {
-      "path": "assets/shoulder_rocket_launcher-47c1r8cp.glb",
-      "sha256": "73492ab6cdfcce04f28b620807fbf17599562c3ff6b5f9265298f31613497128",
-      "size": 126216
+      "path": "assets/prop_trafficbarrier_2-4rxhb0n0.glb.b64.txt",
+      "sha256": "5a998260c1ab23690165d881f2828e5d41b5d11fa0e589132b14808cb76e891b",
+      "size": 30151
     },
     {
-      "path": "assets/side_by_side_shotgun-n9jkbr30.glb",
-      "sha256": "4c96e19e964c05947de809505865cd146f9b925f1e961ef20fbe3d140ed1476b",
-      "size": 104088
+      "path": "assets/prop_trafficcone_1-htca04xd.glb.b64.txt",
+      "sha256": "0935fb4789279ff2cf35d2e7e1f601ee3f7b15061a781b898d7c1c6b3925f0e9",
+      "size": 13846
     },
     {
-      "path": "assets/side_magazine_smg-j71zng63.glb",
-      "sha256": "d7fbd9fc255ac39867e9fc3e2c60bde591542770f75b63e079b06f1fe4824f70",
-      "size": 66680
+      "path": "assets/prop_trafficcone_2-mwh8c59d.glb.b64.txt",
+      "sha256": "654582774b05a0e6629b9c3b7b1b58547359651f561956be3546699dee285e14",
+      "size": 29638
     },
     {
-      "path": "assets/single_action_revolver-hs53qnvg.glb",
-      "sha256": "205d2f95e3649b2df5528fc19ed0bc0171bb9b490978da65a0734c17af4e4582",
-      "size": 42856
+      "path": "assets/prop_trafficlight_1-0mv7veqw.glb.b64.txt",
+      "sha256": "19977099ae3924b766941dad3aed670df680bf7f902f5210ea31056bf911a887",
+      "size": 55025
     },
     {
-      "path": "assets/sledgehammer-kcnqh1bk.glb",
-      "sha256": "e3ec8996f035cf9267cb89ffeeb1ce7a450694f4447300df5441676fd4ca82fd",
-      "size": 76624
+      "path": "assets/prop_trafficlight_2-ce5ay9xa.glb.b64.txt",
+      "sha256": "d5bde957fe19c58ba3f76c5d999d7773a557355df59af4831a00369fe2c5ab9f",
+      "size": 80558
     },
     {
-      "path": "assets/smg_suppressor-5zsabgwm.glb",
-      "sha256": "674028679dc5e299742f84fe70b2f9ffb254698fe71310a88aacaea661aed209",
-      "size": 26984
+      "path": "assets/prop_trashbag_1-5yjv60sd.glb.b64.txt",
+      "sha256": "967a004deafbd1de6c6b25652f7af32aa0f0eb9f7ba11f123478ce14b09eb0fc",
+      "size": 53143
     },
     {
-      "path": "assets/smoke_grenade-gfgjsjew.glb",
-      "sha256": "bef67c3e46b3198c16c04cc18e3b74ff010c26c7f3c13987b86742d09f7e5b73",
-      "size": 30676
+      "path": "assets/prop_trashbag_2-214wwfjv.glb.b64.txt",
+      "sha256": "7234886afd5080a9b9f2da5e15c450c7063e90f3a5c5a6de787a049618b2c779",
+      "size": 102398
     },
     {
-      "path": "assets/sniper_suppressor-817r4en6.glb",
-      "sha256": "12622555ddadbf00d3e79906bcf4b5dd70ea50080477813c860679c429c1ccb9",
-      "size": 30360
+      "path": "assets/prop_watertower-wrab4p13.glb.b64.txt",
+      "sha256": "1932bcedadacd5d75f6fa546a1018291c40184583392191b7c8ad088f0dc25de",
+      "size": 80695
     },
     {
-      "path": "assets/snub_revolver-qqq4y4hz.glb",
-      "sha256": "c21b44955629af4a6894c796ca7d9deaef44ec5db4e7aeefde63b91ac2bc304e",
-      "size": 40788
+      "path": "assets/prop_wheel-w4071b43.glb.b64.txt",
+      "sha256": "fb42f588cc011aa44aa5ba15333973ebaa44be64c02d8f0d64839a3effc9df14",
+      "size": 31214
     },
     {
-      "path": "assets/standard_assault_rifle-wz94m3ff.glb",
-      "sha256": "0559377218d17486260beb067c3cdcce9ea9f74fb1d6a6adc40f7045d779068c",
-      "size": 94544
+      "path": "assets/prop_wheels_stack-r5ttycqx.glb.b64.txt",
+      "sha256": "e24cd3a4aee33799ef7a45ac7d122f881b24711d871bd6e56b3f48a024abb55f",
+      "size": 88630
     },
     {
-      "path": "assets/stick_grenade-h30vz87s.glb",
-      "sha256": "96e498cacec175d1920736777f68fd873f7c47ebdba1f24655e2411ea64eb2b2",
-      "size": 46228
+      "path": "assets/pug-jz04ks0r.glb.b64.txt",
+      "sha256": "36ce33988ef09e8dade068270bf897a8baf10642d17bf8cce9cb446b86ee43bd",
+      "size": 765282
     },
     {
-      "path": "assets/straight_pull_rifle-7avzrfge.glb",
-      "sha256": "a1c3b8d47ecbc7d6ed60c99ef4dcb57ebd0cf1d0a46e4eda9e796cc19274474c",
-      "size": 113056
+      "path": "assets/pump_shotgun-bgwxb1h4.glb.b64.txt",
+      "sha256": "cf4f5ddecb3193608cf2f88b7a359988c934383f0bc3893a99257194124997d9",
+      "size": 175837
     },
     {
-      "path": "assets/straight_sword-kd7a0fa3.glb",
-      "sha256": "da3710571d4781a260053d86c2596fd63ca3f303481e3a56d901225990e95d09",
-      "size": 44392
+      "path": "assets/ragged-mv6qseqp.glb.b64.txt",
+      "sha256": "aca3eca5c2e5d7cfad9eef2319dcc0d3c453ea9aba8808812ec0bb238b4a4ec0",
+      "size": 1662246
     },
     {
-      "path": "assets/subcompact_pistol-casrbw5v.glb",
-      "sha256": "acca24b0f82d383e55756470a8be2771f016641072dfd5d91e4af31a3dd74669",
-      "size": 40528
+      "path": "assets/red_dress-ee3bjeyb.glb.b64.txt",
+      "sha256": "924003fd46637e8825b2cd64002c45a63f7bf90e975c37d086f944573ac2f76a",
+      "size": 1554233
     },
     {
-      "path": "assets/suppressed_bolt_sniper-46d5n52p.glb",
-      "sha256": "aa8ec816f29107556864cbfdada4f4df00e3729202ed61b968a2883266803835",
-      "size": 133640
+      "path": "assets/red_hoodie-bn1b5j1q.glb.b64.txt",
+      "sha256": "96af4341832acc57419ed84a09ebafe637d21e22e94d86d4416dc83bae4eef98",
+      "size": 1861386
     },
     {
-      "path": "assets/tanker_carbine-hsdfj6tn.glb",
-      "sha256": "d02b33fef57367c8473cea6becbd8965fd8ff8c8db89c3885861454853b66e5a",
-      "size": 78836
+      "path": "assets/reflex_sight-abqkppeq.glb.b64.txt",
+      "sha256": "1e710def352f2c04f3885e365fc7334211fbe437b4f8701832159b1b3f62beb1",
+      "size": 23287
     },
     {
-      "path": "assets/tanto_knife-qp8r4514.glb",
-      "sha256": "f924d646cec771de647e3e08a9a5f9d89ba42626428bd0ac03a8944c1debe946",
-      "size": 36828
+      "path": "assets/reunion0-8hb8yvjp.mp3.b64.txt",
+      "sha256": "c050dc58bceb1d221883c685b15e17fca7847f153ab409be89d47bbbdbad0f68",
+      "size": 35185
     },
     {
-      "path": "assets/target_pistol-c81n305b.glb",
-      "sha256": "a755f04321fba63ed6424dd572c6e92868d744a835dd21d02ee03f154d21da33",
-      "size": 45660
+      "path": "assets/reunion1-2cjf40ft.mp3.b64.txt",
+      "sha256": "89de9ceb91b82c0cc269e7490e7ab9e4d7816adb7ef800141a93b522bd90127d",
+      "size": 24325
     },
     {
-      "path": "assets/telescopic_baton-a7y7pqwn.glb",
-      "sha256": "bf1b8e3f914461b216e14482fd33e198acce9c15c8314718bc042f68c42e3d25",
-      "size": 44660
+      "path": "assets/reunion2-4nn7qd7w.mp3.b64.txt",
+      "sha256": "5ab1253dd5a2ffa7cae9b50d4c6d96c5409c4a1cd9a46182d926070c393fd948",
+      "size": 174807
     },
     {
-      "path": "assets/thermal_sight-cpvbsfbc.glb",
-      "sha256": "71e391688cc723818cb69b9c5308a606fba1e02f5dcab9fd17cfa52b7b3cbdd8",
-      "size": 31480
+      "path": "assets/reunion3-g7vd4kxs.mp3.b64.txt",
+      "sha256": "ba6308803ef9d3ad4a0b65454999481297d8b547e681527aa95b70411fc011a4",
+      "size": 161233
     },
     {
-      "path": "assets/throwing_axe-wpe5kbrc.glb",
-      "sha256": "2f4071df7a4436233166b5efc2dd8eaa48e2a079c1d47dbfbc3cfb60b9d771fa",
-      "size": 60904
+      "path": "assets/reunion4-5cnwqgxr.mp3.b64.txt",
+      "sha256": "165cf8218b765bb4f40547bebce27c01bb83195f4f1a77272dffc64c35b34738",
+      "size": 92585
     },
     {
-      "path": "assets/throwing_knife-86rbk90d.glb",
-      "sha256": "5b5e3905dc7ec179fdb55d74e8a6c7c9500ffa994f51a6aa6446182cfd662420",
-      "size": 22480
+      "path": "assets/revolving_grenade_launcher-sb5fdcka.glb.b64.txt",
+      "sha256": "7231ad77b9695f0a79c79d3f7448f760c306db8beba195a370a3fc5dd9b61af8",
+      "size": 132795
     },
     {
-      "path": "assets/throwing_spike-7he0dyks.glb",
-      "sha256": "670466ab3655cd4f1b01ba761a66b2224dcfde8ff02c952188ecdf7ac897e975",
-      "size": 26680
+      "path": "assets/rifle_ammunition_box-h6jk3dqg.glb.b64.txt",
+      "sha256": "f06b0a949ad47f62344bc169fe91d9c5a25962229dc516cf43c13dfa525bf328",
+      "size": 46420
     },
     {
-      "path": "assets/throwing_star-1w55a7f0.glb",
-      "sha256": "776d9c5479ef60ea694a3acc74305fb440651c5ccca0517dea23fe30d99d765f",
-      "size": 12396
+      "path": "assets/rifle_case-9tw62j3t.glb.b64.txt",
+      "sha256": "9528b09004c263a1f3f1143157dcc4b3c2e90d768f61bc566325de940a7c9884",
+      "size": 42065
     },
     {
-      "path": "assets/tomahawk-86ej9a6e.glb",
-      "sha256": "fcd82a8d521b91f10149618c2c89ef56e573c49d5587795cfbb0fb347bc36573",
-      "size": 50192
+      "path": "assets/rifle_magazine-j8m3yk0k.glb.b64.txt",
+      "sha256": "1eb6245434acb1ac8894a4552dbe1f35f03cbb6fca1ba06f25dcf4135d6a0dc2",
+      "size": 15748
     },
     {
-      "path": "assets/tonfa_baton-qmxw3gr9.glb",
-      "sha256": "359dd69b271c77a5b625263119b11eb45000d671c01dc9b7cfc146f5d8aeda85",
-      "size": 58696
+      "path": "assets/rifle_scope_4x-gq8myty2.glb.b64.txt",
+      "sha256": "a67e8d1b404747ad2c20f0a560a7961955b891a525ca8b23ad79fcc4cefc7af4",
+      "size": 59485
     },
     {
-      "path": "assets/top_fed_light_machine_gun-rpx1pqge.glb",
-      "sha256": "28d7d8c72b36055104c27f5249e4b5953d23f6663041d0de926fe52337d364d0",
-      "size": 115228
+      "path": "assets/rifle_scope_8x-dy9df6mj.glb.b64.txt",
+      "sha256": "e348a3ad9c761361f6ee6ff40b7f83bd06d8fb1ef087884c9a9d5082786cf550",
+      "size": 67303
     },
     {
-      "path": "assets/underbarrel_grenade_launcher-qah4t8j7.glb",
-      "sha256": "9458dcc90b5e502e7161636f68578d2cc862b1e13b6125767578fda0cd934f1f",
-      "size": 40980
+      "path": "assets/rifle_suppressor-7n8cyg7k.glb.b64.txt",
+      "sha256": "1677e5de65b52c718d4498a5d026cdeee551063514179de7ad7f6ed1a578c5bf",
+      "size": 50125
     },
     {
-      "path": "assets/vehicle_pickup-0s313a3m.glb",
-      "sha256": "31da0634e774b62e3b7d58f387927d3553f6e6515c5415575219401f40b2dbb5",
-      "size": 270060
+      "path": "assets/rotary_machine_gun-0wxcx6ef.glb.b64.txt",
+      "sha256": "51af69070448b5c062e33ef20af2cbf00372f8a4dd76d16599f532e23967bfe7",
+      "size": 255357
     },
     {
-      "path": "assets/vehicle_pickup_armored-4pe80ygq.glb",
-      "sha256": "f537a7301b8b8216700f332c8db6f93de9bc32eead3bada3690075dffe9e3493",
-      "size": 600932
+      "path": "assets/rotten_suit-s5k1jhjx.glb.b64.txt",
+      "sha256": "36264ac1601c82a3b7059194da57d3b7d7923bf27b3a9f88e5fc85d3f7b58613",
+      "size": 1284312
     },
     {
-      "path": "assets/vehicle_sports-s4ghr96e.glb",
-      "sha256": "7be6da325185c2834a7ab1da6b3002715fba5c98dc48790009cf0dc499b007b1",
-      "size": 249680
+      "path": "assets/runner-9haxfhf1.glb.b64.txt",
+      "sha256": "3605d8543a527b544c21ec99e016c505cbdfe9a90f606cd90a5a08142c900816",
+      "size": 1404781
     },
     {
-      "path": "assets/vehicle_sports_armored-v3twq2hz.glb",
-      "sha256": "b2607b22bc2ac9d9c38e31304fb2be819c927a9db6d3490d60df4c676e88ffd9",
-      "size": 463432
+      "path": "assets/sam-heztanbt.glb.b64.txt",
+      "sha256": "2a1efd696a2a30e92ac4c3a3a4118f2f8a1b4cc05c55921f69f6a868e7231669",
+      "size": 1195049
     },
     {
-      "path": "assets/vehicle_truck-xy3jq7p9.glb",
-      "sha256": "488ae58a87bee17877604b7b5c44cd66174e5bee25d00a4d2ffacd4c31fc066c",
-      "size": 323940
+      "path": "assets/sawn_off_shotgun-dg4myfn5.glb.b64.txt",
+      "sha256": "3374de00753f4f737986bfa7267c21002b50177c501133ecb8a1b2c960898fb0",
+      "size": 116926
     },
     {
-      "path": "assets/vehicle_truck_armored-5kvdfckb.glb",
-      "sha256": "7b57ed1f6c9b5c71c2fa9e5edb665bd212d9bccc2637b854ea39dce9838227ff",
-      "size": 751348
+      "path": "assets/semi_auto_marksman_rifle-6rzfawp7.glb.b64.txt",
+      "sha256": "ace69a35385714a9181dcf63b88dcf525134ed49ec1f00843b264991602837c8",
+      "size": 146859
     },
     {
-      "path": "assets/vertical_fore_grip-5bb75mbe.glb",
-      "sha256": "6569208caf7d846c32af8e3a8616bb566ec2b07fc207c0202883db00a8c918ea",
-      "size": 31780
+      "path": "assets/semi_automatic_shotgun-z6skb11a.glb.b64.txt",
+      "sha256": "ced316550fc27b8fa099405e7555ef65a5d7a8d8f0dcb9fd6bda97eb5a4957a0",
+      "size": 129773
     },
     {
-      "path": "assets/wall_rifle_rack-qd349n1r.glb",
-      "sha256": "7e87cf728072189b9ffd4a66b13df0ec344bf5504570cbe3e505abde2b795c56",
-      "size": 70528
+      "path": "assets/service_pistol-cpespzjj.glb.b64.txt",
+      "sha256": "9ca2cd676d35cdcc4afef5560470fcd0b4a88753001b682bdb38c0b9d7abbafb",
+      "size": 59485
     },
     {
-      "path": "assets/weapon_light-8kh22veh.glb",
-      "sha256": "1bb794502740ec6e0a52ccb08e0636febb6812a3ffe8202cd3681da3add29604",
-      "size": 25692
+      "path": "assets/service_revolver-qfxs0qbg.glb.b64.txt",
+      "sha256": "88246b409a8b43697349e8623122225634c01177b6008d3eab65f8637897e347",
+      "size": 58787
     },
     {
-      "path": "assets/wood_stock_bolt_sniper-y8dgncdb.glb",
-      "sha256": "61893cae310cb8ee41bc57555784f5e831b8af29a572e73d68ea6658df852eef",
-      "size": 110244
+      "path": "assets/shaun-gs3fvd2n.glb.b64.txt",
+      "sha256": "3ed716e1e0876da424f1640256f10e804edc6c254c819e76980a9c2d41a1a194",
+      "size": 1305219
     },
     {
-      "path": "assets/wood_stock_rifle-p9q3gc4f.glb",
-      "sha256": "f10d7b9a9cb1f35c21f6ca17afca2d4bcfa0023544b5accee1b8bff1c9e068c7",
-      "size": 92508
+      "path": "assets/short_carbine-zzewcf88.glb.b64.txt",
+      "sha256": "33543de36d16f04751fe5a53e2cedeca25cd1deff872dfd59e295a315637fba1",
+      "size": 120877
     },
     {
-      "path": "assets/yellow_hoodie-xjjz5jmg.glb",
-      "sha256": "a7728fe57e406eaa70042bd3b1603d656beacdd45064210431bd7e47f04116cf",
-      "size": 2146664
+      "path": "assets/shotgun_ammunition_box-zvm25v9h.glb.b64.txt",
+      "sha256": "a77f58bdac87977c97db84e9c931d9563cd6752362f6a4210ff9bc3d3b6a6836",
+      "size": 56896
+    },
+    {
+      "path": "assets/shotgun_tube_extension-7zy0qrv6.glb.b64.txt",
+      "sha256": "825c41b102d0dd3cdd7bf9e614ac82fcaa66414d08a5968aa34b55c27fe596f8",
+      "size": 20358
+    },
+    {
+      "path": "assets/shoulder_rocket_launcher-47c1r8cp.glb.b64.txt",
+      "sha256": "4988715ad03a70c1ad321dd6a6bff9ee774cebd1b5aa16b30468c697d6a00c37",
+      "size": 169971
+    },
+    {
+      "path": "assets/side_by_side_shotgun-n9jkbr30.glb.b64.txt",
+      "sha256": "e804cb006b6c4eac7fadcd10de2627a84e45effdcc7cb8386a01f089dd63213d",
+      "size": 140172
+    },
+    {
+      "path": "assets/side_magazine_smg-j71zng63.glb.b64.txt",
+      "sha256": "f9e19ae9c8ba61ff40b07261e435f2c196ffdeadff52556cdcf022f17ca3741c",
+      "size": 89798
+    },
+    {
+      "path": "assets/single_action_revolver-hs53qnvg.glb.b64.txt",
+      "sha256": "ca075893a5bcb8f7ec9502f106a298cfe8143a00f8665008a53e46b98f6b2bd0",
+      "size": 57716
+    },
+    {
+      "path": "assets/sk_rsg_bike-g4w0p4sk.fbx.b64.txt",
+      "sha256": "e0474b84ca394f8054fdeb73c20ef6438ebbb9b3d1b40a207c7e1b54ecf9373b",
+      "size": 1524365
+    },
+    {
+      "path": "assets/sledgehammer-kcnqh1bk.glb.b64.txt",
+      "sha256": "b67a987c20552b1c39ca4723a1d39b672b6e65e437fdf349b267e1214b2cca5a",
+      "size": 103190
+    },
+    {
+      "path": "assets/smg_suppressor-5zsabgwm.glb.b64.txt",
+      "sha256": "5ba11827d24c0e7709c404525af0498c4fe98bd4df0b7bdfedf6f9d5f0fe923d",
+      "size": 36340
+    },
+    {
+      "path": "assets/smoke_grenade-gfgjsjew.glb.b64.txt",
+      "sha256": "0b9a2f8899283cc8e3beabd8207a9c53228a1fc8a5e42490512688bc3bbec529",
+      "size": 41314
+    },
+    {
+      "path": "assets/sniper_suppressor-817r4en6.glb.b64.txt",
+      "sha256": "2f0f4486b4276b9d75a6a2fcc552a4722f1bb107035ce50973e08aedd9973f72",
+      "size": 40885
+    },
+    {
+      "path": "assets/snub_revolver-qqq4y4hz.glb.b64.txt",
+      "sha256": "a936fc70d9069ace3a898a9f8ef6aecb90c8d4b1c0a1287dd137c1199b173230",
+      "size": 54928
+    },
+    {
+      "path": "assets/standard_assault_rifle-wz94m3ff.glb.b64.txt",
+      "sha256": "cb4f13018d8a8760ee3a63e563ac53bb53f8d796af314a76f6189d7b38769b61",
+      "size": 127321
+    },
+    {
+      "path": "assets/stick_grenade-h30vz87s.glb.b64.txt",
+      "sha256": "6fe01b24ae032f15b8da632dc12106a08c2326e08f0ec02da4cd14164d3ccd37",
+      "size": 62257
+    },
+    {
+      "path": "assets/straight_pull_rifle-7avzrfge.glb.b64.txt",
+      "sha256": "ce7ea1616ff58a149c8c318db9eca2673cdc627ab05c893a3047c42a0d317051",
+      "size": 152252
+    },
+    {
+      "path": "assets/straight_sword-kd7a0fa3.glb.b64.txt",
+      "sha256": "10b5346513979e1c48779bc3fbc07b2091005c972d06ce300c3433ec9157438e",
+      "size": 59784
+    },
+    {
+      "path": "assets/subcompact_pistol-casrbw5v.glb.b64.txt",
+      "sha256": "196b615ea6f852efbe2022f999e542d5f5edfa81ecee29fbd827230e497fac88",
+      "size": 54581
+    },
+    {
+      "path": "assets/suppressed_bolt_sniper-46d5n52p.glb.b64.txt",
+      "sha256": "714ceaf83c7253904a1357898740e12c741086c1f526bd89fbca92e43e10824a",
+      "size": 179970
+    },
+    {
+      "path": "assets/tanker_carbine-hsdfj6tn.glb.b64.txt",
+      "sha256": "77c106c1b501a87218485fd82b008817f4a83a3c25d115a229677feac09a0d57",
+      "size": 106168
+    },
+    {
+      "path": "assets/tanto_knife-qp8r4514.glb.b64.txt",
+      "sha256": "2ba4c7a5e9bbe209ae0a668a3e170256e920b2d1c00a1f00017612659cc9d253",
+      "size": 49596
+    },
+    {
+      "path": "assets/target_pistol-c81n305b.glb.b64.txt",
+      "sha256": "f942d944ec96db8fc03d48c4baea78656c0b6cc1e697e83ef81c31e65ade276e",
+      "size": 61489
+    },
+    {
+      "path": "assets/telescopic_baton-a7y7pqwn.glb.b64.txt",
+      "sha256": "aa91e3a1e07ac7db899a18762edb001fa123647d5dddbe7b0249f2987d8dbb20",
+      "size": 60144
+    },
+    {
+      "path": "assets/thermal_sight-cpvbsfbc.glb.b64.txt",
+      "sha256": "b93ec45a994cab7177935617499699bf3449618276d31624733df52824a5a0af",
+      "size": 42396
+    },
+    {
+      "path": "assets/throwing_axe-wpe5kbrc.glb.b64.txt",
+      "sha256": "754830fc43565548eca9509641d52856bde94df9135875986e75cac020dbc269",
+      "size": 82021
+    },
+    {
+      "path": "assets/throwing_knife-86rbk90d.glb.b64.txt",
+      "sha256": "a973e31ea5dc634d1a2a68f00b6e23fd9435c774221abcfafd08dedfffe26705",
+      "size": 30276
+    },
+    {
+      "path": "assets/throwing_spike-7he0dyks.glb.b64.txt",
+      "sha256": "21d7c8ed93d4aba64c1dc5f1b5ee58805f182d91fd24f4371122b4b4a00db4f7",
+      "size": 35932
+    },
+    {
+      "path": "assets/throwing_star-1w55a7f0.glb.b64.txt",
+      "sha256": "f4a8f15c71acd47b8733259a6b885042751d183358cef5ad1adfaf3afd70e23b",
+      "size": 16694
+    },
+    {
+      "path": "assets/tomahawk-86ej9a6e.glb.b64.txt",
+      "sha256": "17e2dd9badca3ac1a12197b8f183dee25ddba4ae2bdbe3489f509e18fb620ba6",
+      "size": 67594
+    },
+    {
+      "path": "assets/tonfa_baton-qmxw3gr9.glb.b64.txt",
+      "sha256": "71c7cca3ffd1f0d745e7c7b607073a7bb40c0b26c140c56fceaf31c6730740c3",
+      "size": 79047
+    },
+    {
+      "path": "assets/top_fed_light_machine_gun-rpx1pqge.glb.b64.txt",
+      "sha256": "53d78b4117a0dfcdcc509c6c1bd06df3cbb132ec917d49b81bf02e74093bb549",
+      "size": 155177
+    },
+    {
+      "path": "assets/underbarrel_grenade_launcher-qah4t8j7.glb.b64.txt",
+      "sha256": "10a7ee5e68feff8a6c823e1b75f88658b3e9dd586e39659c205b2f2e3c5dc59a",
+      "size": 55187
+    },
+    {
+      "path": "assets/vehicle_pickup-0s313a3m.glb.b64.txt",
+      "sha256": "8bda83f4ee530a63329787c453acf9f98e1d262e6831ffa1d782540e1c3c40f0",
+      "size": 363681
+    },
+    {
+      "path": "assets/vehicle_pickup_armored-4pe80ygq.glb.b64.txt",
+      "sha256": "c92c729afb6ea188ac73764fa022d223392752881250312da2831f9bb57abb0c",
+      "size": 809257
+    },
+    {
+      "path": "assets/vehicle_sports-s4ghr96e.glb.b64.txt",
+      "sha256": "537074e52e94da61e4596092492760b8bf70bcc03a0178249d1c4b0ca8365ecc",
+      "size": 336238
+    },
+    {
+      "path": "assets/vehicle_sports_armored-v3twq2hz.glb.b64.txt",
+      "sha256": "41ab7ed49c7ba142b06e8e28076a0c4fb16ebd05b1b05f72cf3ebf42efe0e2e9",
+      "size": 624092
+    },
+    {
+      "path": "assets/vehicle_truck-xy3jq7p9.glb.b64.txt",
+      "sha256": "e1261fe06adcc160e6900d4a03e587258a3b7a0736748a2d569af35e561619e6",
+      "size": 436240
+    },
+    {
+      "path": "assets/vehicle_truck_armored-5kvdfckb.glb.b64.txt",
+      "sha256": "9df9250d442081ff7cb6343a46af4fbcd05161c0158a54bec735bd5da28ab91a",
+      "size": 1011819
+    },
+    {
+      "path": "assets/vertical_fore_grip-5bb75mbe.glb.b64.txt",
+      "sha256": "93aec9c934c270bae366fde3e0fb62987a1d790a492442f6c0ed80931e229b70",
+      "size": 42800
+    },
+    {
+      "path": "assets/wall_rifle_rack-qd349n1r.glb.b64.txt",
+      "sha256": "1b8e3ab4fcae52041d3c30e0757ecbff8867064ecf3154fb3f5de4f7e26c368d",
+      "size": 94981
+    },
+    {
+      "path": "assets/weapon_light-8kh22veh.glb.b64.txt",
+      "sha256": "02ba640f528b13719ebbaea5abda4945d635a9cd8473b84cf0fbfe8f0a25c48d",
+      "size": 34599
+    },
+    {
+      "path": "assets/wood_stock_bolt_sniper-y8dgncdb.glb.b64.txt",
+      "sha256": "2fe3869d65fad79651d30863a86badde238db590fc696289695fb60f09133437",
+      "size": 148462
+    },
+    {
+      "path": "assets/wood_stock_rifle-p9q3gc4f.glb.b64.txt",
+      "sha256": "1eeaae7756a5d002d6af4312cd18241500073b9e06e9834a529ace96a6215eb0",
+      "size": 124578
+    },
+    {
+      "path": "assets/yellow_hoodie-xjjz5jmg.glb.b64.txt",
+      "sha256": "d5ec4e8948b2ec0ae41c47b33b7429644fc4496f4bfef2e70fe05ec1fe4dc52c",
+      "size": 2890843
     },
     {
       "path": "index.html",
-      "sha256": "053b8f0be90210844d77df97a49d09477a877482f7d6413a66ae6b88179a1ee5",
+      "sha256": "8e7a8e6735245e5acbc106dd35ed34e87b2cdea723b6ba0ef30e90f0acbdebd8",
       "size": 703
     }
   ]
