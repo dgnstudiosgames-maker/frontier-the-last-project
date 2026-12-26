@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
-  "sha256": "8e7a8e6735245e5acbc106dd35ed34e87b2cdea723b6ba0ef30e90f0acbdebd8",
+  "version": "1.0.8",
+  "sha256": "f2cc5d7b0ae383a27c18a9071d7e7b00867e8ea1912750937576cada9ef64e16",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -114,8 +114,8 @@
     },
     {
       "path": "assets/bullpup_battle_rifle-rzaasc08.glb.b64.txt",
-      "sha256": "7be2e1ee513efab16c012030242ab2a0a76a42bac6510f1cb2ebdea40a105a49",
-      "size": 168671
+      "sha256": "85a82b94be2b891b26d1e84e1b3d3072fd772323b022b2a52dc1cbd81e12faf0",
+      "size": 168670
     },
     {
       "path": "assets/bullpup_marksman_rifle-9n508jva.glb.b64.txt",
@@ -269,8 +269,8 @@
     },
     {
       "path": "assets/dog3-m2jf71az.mp3.b64.txt",
-      "sha256": "d7e3683d38a70ac135aecb78741ad731705b3bd6d70dcdc4390dbfffa4ee6e87",
-      "size": 188770
+      "sha256": "dbf73c7598ceb4b535c9cddf60e15c1643509d293a1d74b751957035a79526cc",
+      "size": 188769
     },
     {
       "path": "assets/drum_fed_smg-6xzn6myf.glb.b64.txt",
@@ -284,8 +284,8 @@
     },
     {
       "path": "assets/drum_magazine-qzbrzm1w.glb.b64.txt",
-      "sha256": "6d7cc95017ecffd0f9a9a19349bea0ed89d67ee66b973621fdc2f3c1734c1129",
-      "size": 18383
+      "sha256": "5a2eabc1a09f66a1a79ac3114b9bb5860fe68e42f37cdb9690fd50cfce357b28",
+      "size": 18382
     },
     {
       "path": "assets/extended_pistol_magazine-5g075962.glb.b64.txt",
@@ -423,14 +423,14 @@
       "size": 34187
     },
     {
-      "path": "assets/index-ez5c5ec1.js",
-      "sha256": "93402c9645f4bc87b8f86fc14c2b3aed5ecb45c67f209b9bb085840864565683",
-      "size": 1454369
+      "path": "assets/index-96pm2rpb.js",
+      "sha256": "b6ef72af14b3a2a3ec1e4b9b09b7fe513adabebee5f8a546e2814cc29247aed7",
+      "size": 1468828
     },
     {
-      "path": "assets/index-yz2gmtqe.css",
-      "sha256": "ebab4c202b2674b97e90557a5a44b042ca98d8e32259f909ef91230f929fecec",
-      "size": 76576
+      "path": "assets/index-w01v6q36.css",
+      "sha256": "aa6b3410b5dcb1123ce32e05a160a092476d6518e6012d956d217d5bba7fc488",
+      "size": 79261
     },
     {
       "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
@@ -454,8 +454,8 @@
     },
     {
       "path": "assets/intro-02-dy8hx50f.mp3.b64.txt",
-      "sha256": "a2ac9a466cb6c65737855c64cf19384c9c6b48c996b2b44ff53f8cc01d434ec3",
-      "size": 53026
+      "sha256": "002a11dd6a1e9f6796f789a76534c3dfabd0e87a93f8126f3147515a361e32ee",
+      "size": 53025
     },
     {
       "path": "assets/intro-03-wdj0xr58.mp3.b64.txt",
@@ -489,8 +489,8 @@
     },
     {
       "path": "assets/intro-09-0jj6dch1.mp3.b64.txt",
-      "sha256": "1abbe416549ba4b553c557cc70a68eb08b48dd4d7a8aa250e647b88252592775",
-      "size": 82114
+      "sha256": "1cc27339cf40df9e544d735ed1429fb5c155d15c15eb27152eb86c6cf9d204f5",
+      "size": 82113
     },
     {
       "path": "assets/intro-10-v731pcx6.mp3.b64.txt",
@@ -519,8 +519,8 @@
     },
     {
       "path": "assets/intro-16-49wxa0wq.mp3.b64.txt",
-      "sha256": "8470055cb376bdb10e2616c0076b74e1fe1bd8788a08a4c5d5f657cc24e36191",
-      "size": 101506
+      "sha256": "5f97fdf359fe0d4861fdd97dabf09f1309712f09a6eec1aced901d98305e19da",
+      "size": 101505
     },
     {
       "path": "assets/intro-17-5nz6c583.mp3.b64.txt",
@@ -618,9 +618,9 @@
       "size": 79786
     },
     {
-      "path": "assets/intro-37-m4vgqbtm.mp3.b64.txt",
-      "sha256": "9e845cb118707d035a1023e2dc0cc48d31e62c3ec190821ff92a40a42b4b7ecf",
-      "size": 27428
+      "path": "assets/intro-37-kmde9nrr.mp3.b64.txt",
+      "sha256": "469ea147f9bb211dab1229da2c58acca63f47e2ee1a886f8ed5d03a1d56dc22c",
+      "size": 18750
     },
     {
       "path": "assets/intro-38-f69444ny.mp3.b64.txt",
@@ -729,8 +729,8 @@
     },
     {
       "path": "assets/night_vision_sight-51mnx73h.glb.b64.txt",
-      "sha256": "9e372e8e88d02c7998d4f1ec6dbb0d52a08d50971d36417f9123ec04f330f3b8",
-      "size": 73731
+      "sha256": "842a8b1ef6888e03a36d7003cb5acf5137a09a309afb18d6b7169ad0acaba4dd",
+      "size": 73730
     },
     {
       "path": "assets/office_clerk-my2cdn1x.glb.b64.txt",
@@ -748,9 +748,9 @@
       "size": 1364931
     },
     {
-      "path": "assets/paw0-0wy7wzx4.mp3.b64.txt",
-      "sha256": "943a1237ed50d6cce6e72775c74096ae6617849f4bb02f02444034605557e0fd",
-      "size": 33246
+      "path": "assets/paw0-z9fesp64.mp3.b64.txt",
+      "sha256": "f9faeab7709318c6ab865559400d091075e2de075fb6340e36503f9af2aee1d8",
+      "size": 34793
     },
     {
       "path": "assets/paw1-pba8zb74.mp3.b64.txt",
@@ -774,8 +774,8 @@
     },
     {
       "path": "assets/pistol_case-9jrtx3fz.glb.b64.txt",
-      "sha256": "69707977749f73ebfdba03675e73210cf8d3e7a0ab0e03c72066905a97e95207",
-      "size": 49188
+      "sha256": "3a32655a90d70e892fa63a03fd62ca5cfb7e25e7c13b38187e14145c82bfd24e",
+      "size": 49187
     },
     {
       "path": "assets/pistol_magazine-jas34xx4.glb.b64.txt",
@@ -973,14 +973,14 @@
       "size": 23287
     },
     {
-      "path": "assets/reunion0-8hb8yvjp.mp3.b64.txt",
-      "sha256": "c050dc58bceb1d221883c685b15e17fca7847f153ab409be89d47bbbdbad0f68",
-      "size": 35185
+      "path": "assets/reunion0-jmqff2y4.mp3.b64.txt",
+      "sha256": "9ca2d9a1e155f4d80922fcabc8e4252c4e922174b50fd78988957fe12e9428f4",
+      "size": 37746
     },
     {
-      "path": "assets/reunion1-2cjf40ft.mp3.b64.txt",
-      "sha256": "89de9ceb91b82c0cc269e7490e7ab9e4d7816adb7ef800141a93b522bd90127d",
-      "size": 24325
+      "path": "assets/reunion1-dqfgn33s.mp3.b64.txt",
+      "sha256": "743a270dfb4cb18036f72d6782fada9454ff8569d79305924bede29f67027ddf",
+      "size": 17486
     },
     {
       "path": "assets/reunion2-4nn7qd7w.mp3.b64.txt",
@@ -1269,8 +1269,8 @@
     },
     {
       "path": "assets/vehicle_truck_armored-5kvdfckb.glb.b64.txt",
-      "sha256": "9df9250d442081ff7cb6343a46af4fbcd05161c0158a54bec735bd5da28ab91a",
-      "size": 1011819
+      "sha256": "cd7f27b0c25cad12aa01bfa7e77a3cdec00d46a6f66cd63aae5cacb725da6280",
+      "size": 1011818
     },
     {
       "path": "assets/vertical_fore_grip-5bb75mbe.glb.b64.txt",
@@ -1304,7 +1304,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "8e7a8e6735245e5acbc106dd35ed34e87b2cdea723b6ba0ef30e90f0acbdebd8",
+      "sha256": "f2cc5d7b0ae383a27c18a9071d7e7b00867e8ea1912750937576cada9ef64e16",
       "size": 703
     }
   ]
