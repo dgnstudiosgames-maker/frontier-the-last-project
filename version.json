@@ -1,6 +1,6 @@
 {
-  "version": "1.0.16",
-  "sha256": "73a7c12e4f2d6c9d895d15cf537c17df49c625e6ec965d68db7f9239af06dacd",
+  "version": "1.0.17",
+  "sha256": "a0a9b633ac8b6fc1bbbeac9562bdde2484682a4d960f2fa034dcc2f10ab238c9",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -653,14 +653,14 @@
       "size": 34187
     },
     {
-      "path": "assets/index-j2fqyrw5.css",
-      "sha256": "5517c4557805bdbbbe98248c4d04756fed4e387fadbe6f1299cdb2b04631bb09",
-      "size": 79475
+      "path": "assets/index-a16jrqmy.css",
+      "sha256": "08e0a5e56574172f216545b72ee67822103aebd8c89b2a3e5e26a29d1831aad1",
+      "size": 79722
     },
     {
-      "path": "assets/index-rse927za.js",
-      "sha256": "ad64bb5f76dc254088723e74fcc3d2e5e891444e3e1898430b8f6531b2e5b8c7",
-      "size": 1525009
+      "path": "assets/index-zwym24pd.js",
+      "sha256": "253e182b31cb1d21362b2fcea58832db7b6b3b280e7cae190efe4d28e6a0c73c",
+      "size": 1526551
     },
     {
       "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
@@ -896,6 +896,11 @@
       "path": "assets/lis-h6je1wc3.glb.b64.txt",
       "sha256": "75ec96b06da1ef9c05fce494e2cc73087472f3f623b92ec7978ed6851ba13552",
       "size": 1181781
+    },
+    {
+      "path": "assets/loading-logo-gaps6bw6.webp.b64.txt",
+      "sha256": "4262ebfb3a826ad16820c52323c7dbcbb7ebbfb78de031a6579f55cebd0b896c",
+      "size": 91393
     },
     {
       "path": "assets/long_barrel_rifle-703zwzkd.glb.b64.txt",
@@ -1534,7 +1539,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "73a7c12e4f2d6c9d895d15cf537c17df49c625e6ec965d68db7f9239af06dacd",
+      "sha256": "a0a9b633ac8b6fc1bbbeac9562bdde2484682a4d960f2fa034dcc2f10ab238c9",
       "size": 703
     }
   ]
