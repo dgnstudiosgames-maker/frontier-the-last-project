@@ -1,6 +1,6 @@
 {
-  "version": "1.0.10",
-  "sha256": "d44d5c4362839f9f360fc20082fe9f7cb76597821e07b0d033cf2ec11c5fc4f2",
+  "version": "1.0.11",
+  "sha256": "005fdbece23a6330a7a4d32c7ba0da9ea5bda256a0b3e25c5cce1862ff39a4ab",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -194,13 +194,13 @@
     },
     {
       "path": "assets/collar1-7wkbhafj.mp3.b64.txt",
-      "sha256": "4f4af14c7dd635a4ada071e47fb3c3142662b1ec64a695d75bb7847bd7224e09",
-      "size": 120084
+      "sha256": "c1258a5e21b68b9c6b4b94186bdd9b4bf8e0c8f4af65a05128ed75164070d89f",
+      "size": 121285
     },
     {
       "path": "assets/collar2-8r2ev397.mp3.b64.txt",
-      "sha256": "e8618effa524ae91d6aaf49be20d470d65ba40f7735671741dabd33461258d6d",
-      "size": 59412
+      "sha256": "9ee45b53b9d8b25092a6334f16d83182706a0bdba16fad883c7f0180c0777658",
+      "size": 60007
     },
     {
       "path": "assets/combat_knife-f1bx6wmz.glb.b64.txt",
@@ -259,18 +259,18 @@
     },
     {
       "path": "assets/dog1-jsv9s74n.mp3.b64.txt",
-      "sha256": "830787423fe12c76c1dba1b356b5e6a1a4488cae1ef629c6a42fb35eef0d2858",
-      "size": 156180
+      "sha256": "9b921346d6300d30db1a12a2f42932645b9a7b7c6e9a4a9c23d4d6f68355c5dc",
+      "size": 157742
     },
     {
       "path": "assets/dog2-h36fmm37.mp3.b64.txt",
-      "sha256": "7c2b4d5ca2a7b8879323456a89e1251bacc7f648dc9ec6fbf34087be1e68fc2e",
-      "size": 234900
+      "sha256": "5c8daa7379150be0f921941a3e13e644f19bc159632787742818fe87446e3475",
+      "size": 237249
     },
     {
       "path": "assets/dog3-0b4shdmn.mp3.b64.txt",
-      "sha256": "92e3ac81bb2b1321dd14d3382bb1b0797b8bae4d6fdea65f40c4302af2d5e8d4",
-      "size": 190356
+      "sha256": "7060857cbcaeba013aee9658039ed1f270237c92469ac809ef73488941058a72",
+      "size": 192260
     },
     {
       "path": "assets/drum_fed_smg-6xzn6myf.glb.b64.txt",
@@ -423,14 +423,14 @@
       "size": 34187
     },
     {
-      "path": "assets/index-3wkzvt8k.css",
-      "sha256": "dd6ac4f6af7c921e616efe4da61ec1fc54a31dc691e67d324d15830b8332250d",
-      "size": 79179
+      "path": "assets/index-bs3kr324.css",
+      "sha256": "5462a7d75747e3be329c9f52c791bfbe35ada9e9537a6ec629b22c52f4d6e7ab",
+      "size": 79135
     },
     {
-      "path": "assets/index-q1c15g17.js",
-      "sha256": "f5c937025293a5634b23a4bed99f6e94e07a31a86477a5e07738ecf0dec9441a",
-      "size": 1489004
+      "path": "assets/index-jadf98th.js",
+      "sha256": "11a286aec0b1a18b991ac847df69feb3294844f4e3df8f0cfea967e8738fb617",
+      "size": 1491000
     },
     {
       "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
@@ -444,58 +444,58 @@
     },
     {
       "path": "assets/intro-00-t14cnmzw.mp3.b64.txt",
-      "sha256": "cbac226cb4a513a10873a4c9108ddb8c435eac0add0cf65c248cec4471601d59",
-      "size": 82452
+      "sha256": "0a3b1817f473e5d7672a1e36fd559072a107efe5caf7ef06e6921ab489039212",
+      "size": 83277
     },
     {
       "path": "assets/intro-01-jjgbh9j4.mp3.b64.txt",
-      "sha256": "38adc3d0d72916f73e5eae5c1e8cd21673646790a4ef86518672b18067e736df",
-      "size": 251412
+      "sha256": "914037b06477ee41409294cf8929b38d10a940250381f228458ed3140a98e232",
+      "size": 253927
     },
     {
       "path": "assets/intro-02-vmt6ps8q.mp3.b64.txt",
-      "sha256": "a86911ba24bd3fb18cccc15087a8a4aafe8f7e0801cbbeae175f046dbb9c4e1c",
-      "size": 49044
+      "sha256": "410dab529689f9144ad5a5fb60a45c0d4772524885c06a5694e9a5572748e23f",
+      "size": 49535
     },
     {
       "path": "assets/intro-03-0v3vdtgz.mp3.b64.txt",
-      "sha256": "7350b6535989e4a28318bf569050ec3db576e0bb7a662d3125e0c568d0fcb759",
-      "size": 244116
+      "sha256": "935930f4f1e8e20cac17687f82f436380ade5a2a072e34d6a804b2c0beed7451",
+      "size": 246558
     },
     {
       "path": "assets/intro-04-gfsa9248.mp3.b64.txt",
-      "sha256": "122dcd2c02516bc4c5200ce891b5c42f7933431fb1250d02b11b20d7011b397b",
-      "size": 60948
+      "sha256": "cc70ac61fffce2ad6d3926e823d22da3ffd1713f07f69b296e2926e240425048",
+      "size": 61558
     },
     {
       "path": "assets/intro-05-gt6fwpnn.mp3.b64.txt",
-      "sha256": "7372e022cde889b8b199961b0ff4b6d9809888053b47775c3780cc00c206dec9",
-      "size": 120084
+      "sha256": "84e32102ffb0808991dbe493394f85019c97ac602356c6860dee999a957697ec",
+      "size": 121285
     },
     {
       "path": "assets/intro-06-f5sjffqr.mp3.b64.txt",
-      "sha256": "a7db7baa26d2219759b442798dd77aa1d0d58a9389ad8611d89f7c01c2ed2aaa",
-      "size": 56724
+      "sha256": "e354267de532fb177c00c78e155e817fabbcbb308aeaade7e016593ed371b21b",
+      "size": 57292
     },
     {
       "path": "assets/intro-07-bwmex8gc.mp3.b64.txt",
-      "sha256": "63329e4c2f19cfe33f8c00ac20bc52458159c649251014ffaa3ee6f81fcb0e35",
-      "size": 62484
+      "sha256": "20d876aafc3f9b8ab03547e3615e5f03caf01786e0c64cd91317c952caf6faad",
+      "size": 63109
     },
     {
       "path": "assets/intro-08-cn86fggn.mp3.b64.txt",
-      "sha256": "8244d0f84fcaa8607727fbba5bd6cef7624d81ad87fe05bfac07e17d554f96d8",
-      "size": 145812
+      "sha256": "edb9a38118121a4561abbf559e61c92196f1875f9ad9460811768df40578e249",
+      "size": 147271
     },
     {
       "path": "assets/intro-09-aemgmg0n.mp3.b64.txt",
-      "sha256": "42b0b385501b348312a3de2ee0e734209d609f1cbcc0d7a361d35faf2cff2256",
-      "size": 82452
+      "sha256": "e584cfa94473c571d038de44342595de6886318fab021715922d291f9d639fab",
+      "size": 83277
     },
     {
       "path": "assets/intro-10-jvr3dg0z.mp3.b64.txt",
-      "sha256": "4c4c2b670a20f5175ec2179a68f7a6abb96ab5265fc1716968b0e196ec02946e",
-      "size": 103956
+      "sha256": "3f6488a704306577dee8f2e9ac9e60e056c4f35df0ab923f96c33535b0220b3f",
+      "size": 104996
     },
     {
       "path": "assets/intro-11-mtqmcswr.mp3.b64.txt",
@@ -514,23 +514,23 @@
     },
     {
       "path": "assets/intro-15-gqf1afjv.mp3.b64.txt",
-      "sha256": "1a0da1261e77db687f18b7e548dd7a980a027899fc6314e982c9fe092ee0744c",
-      "size": 84756
+      "sha256": "64523bd76b263ae16a728dae84b170f249fe348d8ec1202e59a6fda7d40df471",
+      "size": 85604
     },
     {
       "path": "assets/intro-16-6z3p063h.mp3.b64.txt",
-      "sha256": "635a8ed0272f151ae9e79e4016264d0df918f503679516333df286dec1c41e8b",
-      "size": 89364
+      "sha256": "c7e95922bcd7e9d30a5f3235c1dea050322a2a2acd8357623d6495cb745e5765",
+      "size": 90258
     },
     {
       "path": "assets/intro-17-jwz2tk5h.mp3.b64.txt",
-      "sha256": "86ce4405d42dd14cd5eea5f77b3eb6a97c58ddee32c0aacc11b7bf9eed7c1982",
-      "size": 123540
+      "sha256": "4664fc476946c3c37c332514e2d026f0b5370cda4279cee44d41bd6961220280",
+      "size": 124776
     },
     {
       "path": "assets/intro-18-x4gfszaj.mp3.b64.txt",
-      "sha256": "d1a25ccee3d6aa3aaa794ad19d59a0cab593f77256142fe24604f99b83409285",
-      "size": 165396
+      "sha256": "27624f0eeee6104fdcf765d8fd6fbcedf17deae2cdc9fdf02c74757e5c422cc8",
+      "size": 167050
     },
     {
       "path": "assets/intro-19-00f2w869.mp3.b64.txt",
@@ -549,23 +549,23 @@
     },
     {
       "path": "assets/intro-22-eb2ph0f9.mp3.b64.txt",
-      "sha256": "d6cb6d9b3b182a0e87f46e8cba2ce1b7eb4bf0786853096e3541e2785ab03721",
-      "size": 47892
+      "sha256": "63ffd998ed84d3cb83ce14d169e63366bcf35125a77e3464ff4b3e72aabd6e4d",
+      "size": 48371
     },
     {
       "path": "assets/intro-23-jz1rh9cq.mp3.b64.txt",
-      "sha256": "07287e44b741ce5663e5d266a276b8ddb5f769d70b145fdf4f88dbc5dfded1ae",
-      "size": 102804
+      "sha256": "c9c9f6f52dbb41fa8750f635bc6ba0a2b0a9a5a8ba6454f6b678e80ae8926e22",
+      "size": 103833
     },
     {
       "path": "assets/intro-24-6ds33yck.mp3.b64.txt",
-      "sha256": "78521909419a4291e3c4bf3ca43431fcbb555bd50a29ade9147bbd98dc98893b",
-      "size": 82452
+      "sha256": "5fb0a6b271577dcb22f99cd50771f565b20dff7da1f702a82910b0afcd0d2315",
+      "size": 83277
     },
     {
       "path": "assets/intro-25-0dvh9yj7.mp3.b64.txt",
-      "sha256": "b5abd36c9570b5f6f2a1166f7ce480ec9d9f8eb3d92a4ebf71015a296345443f",
-      "size": 97044
+      "sha256": "c8f728642a28d79fe1e9d1d4bc0fa1c75ce2a97198617f3852cfc59f962e7531",
+      "size": 98015
     },
     {
       "path": "assets/intro-26-jmwtd7w0.mp3.b64.txt",
@@ -579,43 +579,43 @@
     },
     {
       "path": "assets/intro-28-fwz1y7ts.mp3.b64.txt",
-      "sha256": "7c7021464456a7e71b6678e849328b38f6309ea4759ec6989a8feb032dfea32d",
-      "size": 94356
+      "sha256": "e3f3d29442680e19b03fe24b229f02a171824a6c58cd03e1b6d01b2ad4b9a545",
+      "size": 95300
     },
     {
       "path": "assets/intro-29-b1n7t3nm.mp3.b64.txt",
-      "sha256": "2c806a6111984626fcc90e6df651689c3c95bf037d3d731bae2d5cf600034f23",
-      "size": 55572
+      "sha256": "22dbbf5ac601e86616f0c646dbee070a6af43b5c8c5cfe87fe78e5ead1577644",
+      "size": 56128
     },
     {
       "path": "assets/intro-30-yd3rqzgc.mp3.b64.txt",
-      "sha256": "a0d4bca798fc7c34318ca9d6681942eee6eaffc8d9902c224c689dfb33963a5d",
-      "size": 115092
+      "sha256": "d49a31e5d5f357eaf271e70068c4a82fdfcdba265ae2ebd34d2c1aa3aa0970c9",
+      "size": 116243
     },
     {
       "path": "assets/intro-32-swv9wzd5.mp3.b64.txt",
-      "sha256": "4f7d84278c3ca947ddd3010acb5ca90fc7e0d368c42c9cc48cf327a9b81b638a",
-      "size": 102036
+      "sha256": "80729c09471e82316df941df07b1e3fb084f0ea0a5241c90f0ea30b587dfd9d4",
+      "size": 103057
     },
     {
       "path": "assets/intro-33-qryvb106.mp3.b64.txt",
-      "sha256": "a6318de25c00bced059f54308e405c5c9ca904c57a27784caabe0f809b927305",
-      "size": 174996
+      "sha256": "4930f5756bb3dcd50032fe8372409c254f8180078f09ec1565a062f100ae44d0",
+      "size": 176746
     },
     {
       "path": "assets/intro-34-59hvta11.mp3.b64.txt",
-      "sha256": "c50dd651ba63812e3ffed3b2fce20da2f483e08bd7e7e9dc80d4f54efca43ace",
-      "size": 74388
+      "sha256": "7a66810297e1ba17ad9c0e4c509dcba04c4ce4a0c457b355a718e96d6365e096",
+      "size": 75132
     },
     {
       "path": "assets/intro-35-ne4awrse.mp3.b64.txt",
-      "sha256": "04fe8bb199ac1adfcbe087cc15c0843feb126afbd40635b4b922fb1917e8805b",
-      "size": 156180
+      "sha256": "a4d7491eb26535fb59739375b1fda8e5676c6b6cc6dfd6b30e3913fca0b6cc2f",
+      "size": 157742
     },
     {
       "path": "assets/intro-36-d5p7rs2w.mp3.b64.txt",
-      "sha256": "8be58dc1b6c20aabf8a8b395e68b881ba0b94a59e28205ef1b9e3a7b26ecd730",
-      "size": 78996
+      "sha256": "dc771b0f02bb3ee9ead488d45ee06c4473afae6ee06c8dab77d288d7239259c6",
+      "size": 79786
     },
     {
       "path": "assets/intro-37-kmde9nrr.mp3.b64.txt",
@@ -624,28 +624,28 @@
     },
     {
       "path": "assets/intro-38-16r846gc.mp3.b64.txt",
-      "sha256": "1dcfdb721ca8a48747940d826365455ec920796da0c775e8a21e5d5e0a6ab13c",
-      "size": 113940
+      "sha256": "6f15ee1d965f314b685c7144bcfe380a5bbd9e64f35bc76a21dcbb5df8765dc4",
+      "size": 115080
     },
     {
       "path": "assets/intro-39-tt4pm1j7.mp3.b64.txt",
-      "sha256": "a568a198969813da7087756b6f8bbe43e8307a1e4794e149d54ee5e0b72954da",
-      "size": 77076
+      "sha256": "3a598d2f42b8cc25b29b39f3b4afd71db31cafb1fbfb45c0bb64cc5ec9050062",
+      "size": 77847
     },
     {
       "path": "assets/intro-40-rd6t35z6.mp3.b64.txt",
-      "sha256": "f157914fc33a29b98a75ee2f30d8df4be9453a997d6b2d3178067763174f8c55",
-      "size": 108180
+      "sha256": "0cab45853b48107c1354dfa9a5dfe1afa71f6e529b33bd526ea8ba236f8ba283",
+      "size": 109262
     },
     {
       "path": "assets/intro-41-taaayjd4.mp3.b64.txt",
-      "sha256": "9ed242f17b56720f42c3e76a0c1e7883a8c48e4cd4cf5d3c103f6967349f956c",
-      "size": 93588
+      "sha256": "c2c7459ecea0fbeb440b31b1db057b4419eb85bf677b0f2067f3daf93b99f1e2",
+      "size": 94524
     },
     {
       "path": "assets/intro-42-txv5r8se.mp3.b64.txt",
-      "sha256": "5426250a5701ddae7d771078cf1a18936c74a13c40b4b910acf851aad2e3fe2b",
-      "size": 158484
+      "sha256": "1e49df1fe999d1ec1b6095421e25d6209799d9821ccbff5d5411868a4a6d5710",
+      "size": 160069
     },
     {
       "path": "assets/laser_module-m6d27dmp.glb.b64.txt",
@@ -754,13 +754,13 @@
     },
     {
       "path": "assets/paw1-hq2j7sxw.mp3.b64.txt",
-      "sha256": "5895c7141dc8bb768cc4b7fe1fb12e209bb4a7d583d6bb5c5478ad5cfcef2e7f",
-      "size": 148116
+      "sha256": "6ee51ec933a34aec208b3928871f4544ad2448663de080c22e82c07324cc54b7",
+      "size": 149598
     },
     {
       "path": "assets/paw2-zvpyfh4s.mp3.b64.txt",
-      "sha256": "7edf02060b01cf1d266a16684324f05d9e01d6b095860ae6104a17eaf2d9a81d",
-      "size": 104724
+      "sha256": "97a68b82335f40636b1f90fa859e7aa2b3e6caf185682a1653b4f54292407e56",
+      "size": 105772
     },
     {
       "path": "assets/pdw_with_brace-n2ab4h9j.glb.b64.txt",
@@ -984,18 +984,18 @@
     },
     {
       "path": "assets/reunion2-7xakv506.mp3.b64.txt",
-      "sha256": "4459bb164b98e6d7ebadf3edf0cc984ab13215a8e0aa4c04ca4b17535b68c27b",
-      "size": 168852
+      "sha256": "a051a04e919cb61b2b5bedab84ea6c1392fcf6a197f51b6f9d9468c331be7db6",
+      "size": 170541
     },
     {
       "path": "assets/reunion3-07fjezdx.mp3.b64.txt",
-      "sha256": "b02ac31ce924f0d15379e8fdd1c5925acb88237814749cf057172aeddf0ee55d",
-      "size": 158484
+      "sha256": "e8a87a676c4c11f6b14fcf84d44a023dc097245d85048e9843ee4652201609e4",
+      "size": 160069
     },
     {
       "path": "assets/reunion4-3rn9y2fx.mp3.b64.txt",
-      "sha256": "38d6c6c0d7478674793b1365e96e870b39f75027db0ba7b34720fb888c8af3ce",
-      "size": 87444
+      "sha256": "5b499ed68e3048550c7af7568c931b555a2e1e76a8e835492d1fa3f014ea8a8d",
+      "size": 88319
     },
     {
       "path": "assets/revolving_grenade_launcher-sb5fdcka.glb.b64.txt",
@@ -1304,7 +1304,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "d44d5c4362839f9f360fc20082fe9f7cb76597821e07b0d033cf2ec11c5fc4f2",
+      "sha256": "005fdbece23a6330a7a4d32c7ba0da9ea5bda256a0b3e25c5cce1862ff39a4ab",
       "size": 703
     }
   ]
