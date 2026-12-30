@@ -1,6 +1,6 @@
 {
-  "version": "1.0.36",
-  "sha256": "0b1ca20031f4d93c75edc3c5597cc2e299e3575bc2f22203260ad7fae400ac3c",
+  "version": "1.0.37",
+  "sha256": "dc2625e2cbd1efb49cb8c55df78a1bc4c09b0a606406dc6bd95e14c5e1093636",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -498,6 +498,16 @@
       "size": 35965
     },
     {
+      "path": "assets/frontier-icon-192-etyq7pk5.png.b64.txt",
+      "sha256": "a05ebb08d453f62ea106d6051362f18dbba7149390ac34403b8e182aa12583aa",
+      "size": 91692
+    },
+    {
+      "path": "assets/frontier-icon-512-7h4axtn4.png.b64.txt",
+      "sha256": "b02b27b83b880a1dd1b40046c0b77f79d9f3451ce605b7f001eba839fc9e8f00",
+      "size": 632749
+    },
+    {
       "path": "assets/gas_grenade-hg9rtnbk.glb.b64.txt",
       "sha256": "819b16743844888c5878cf5fff17fd2619d4bac4e10af8a28220d795b8f74414",
       "size": 43713
@@ -676,6 +686,11 @@
       "path": "assets/index-6qdekfpp.js",
       "sha256": "b286842f2d4637567d89d6dd845cd304a92b19d3507ec1a2bbd311a580050b4a",
       "size": 1565589
+    },
+    {
+      "path": "assets/index-99srqdfs.js",
+      "sha256": "2a26109477f1dc85f0ea5fff45d27bce05a5f6651de279cb19fc6c56bae456ea",
+      "size": 1625084
     },
     {
       "path": "assets/index-a37026w6.css",
@@ -1613,9 +1628,19 @@
       "size": 2890843
     },
     {
+      "path": "favicon.svg",
+      "sha256": "a9ec20b0a27c92e3d59a7579d61dfc2f5b880010c66023982bc989a043bff62e",
+      "size": 626682
+    },
+    {
       "path": "index.html",
-      "sha256": "0b1ca20031f4d93c75edc3c5597cc2e299e3575bc2f22203260ad7fae400ac3c",
-      "size": 703
+      "sha256": "dc2625e2cbd1efb49cb8c55df78a1bc4c09b0a606406dc6bd95e14c5e1093636",
+      "size": 714
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "78730b6b849f5c14be5da47f98e02a999bcf8bfaa014504732f13ab10d9737bb",
+      "size": 525
     }
   ]
 }
