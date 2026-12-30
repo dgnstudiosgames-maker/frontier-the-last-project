@@ -1,6 +1,6 @@
 {
-  "version": "1.0.33",
-  "sha256": "987337a187f6204c0d8849f329cd9e73b27e24b269016323a5a5a5242ff3ce7b",
+  "version": "1.0.34",
+  "sha256": "842d4f4bbb515ba36e00a59545778f5b2e3a135b2ea68aece52a00ab77dccb67",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -691,6 +691,11 @@
       "path": "assets/index-fjyb9y4m.js",
       "sha256": "88abc3a9dcdb7c41fa69a3069cfcc516783d771c5c9410f4ebd737de4dae5213",
       "size": 1598905
+    },
+    {
+      "path": "assets/index-rdkwkz6f.js",
+      "sha256": "d729371937de7d2806ce4d2cc3da7e3060e7843f8f2a9464f03a9a5dd6b474bd",
+      "size": 1619595
     },
     {
       "path": "assets/index-rq9mz4f3.css",
@@ -1594,7 +1599,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "987337a187f6204c0d8849f329cd9e73b27e24b269016323a5a5a5242ff3ce7b",
+      "sha256": "842d4f4bbb515ba36e00a59545778f5b2e3a135b2ea68aece52a00ab77dccb67",
       "size": 703
     }
   ]
