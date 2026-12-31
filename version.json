@@ -1,7 +1,6 @@
 {
-  "version": "1.0.38",
-  "sha256": "b1c791420cf43cb3948f09d66bcb468e9a4e387444636c7a2c101d1a32ba2528",
-  "force": true,
+  "version": "1.0.39",
+  "sha256": "83ec6ea877f501729f46c84ac3c69357fad8849059a30dddb2a0a165b1864c56",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -664,14 +663,14 @@
       "size": 34187
     },
     {
-      "path": "assets/index-dzrdchq6.css",
-      "sha256": "b22cc5ce1bf5b2468695b1f92b0491c7f92a865a65f06291a2ec4ac8901b5e53",
-      "size": 87631
+      "path": "assets/index-bch4x9j8.css",
+      "sha256": "58b3cfcb61d1acfa4c01a261952ae774409ff517c84b79e4c39739e06fd0e96f",
+      "size": 89098
     },
     {
-      "path": "assets/index-g1ctjkjb.js",
-      "sha256": "97a69e708759439eba329db83986e9c9c18f5e8bc3f4e2cc3d6f8ed8632e30e7",
-      "size": 1640030
+      "path": "assets/index-r3qq30db.js",
+      "sha256": "bad9058d58183898e0c2a401a260fae94224183d4f0ab16ebd702357b3c2dca3",
+      "size": 1643935
     },
     {
       "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
@@ -1550,7 +1549,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "b1c791420cf43cb3948f09d66bcb468e9a4e387444636c7a2c101d1a32ba2528",
+      "sha256": "83ec6ea877f501729f46c84ac3c69357fad8849059a30dddb2a0a165b1864c56",
       "size": 714
     }
   ]
