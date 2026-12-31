@@ -1,6 +1,6 @@
 {
-  "version": "1.0.39",
-  "sha256": "83ec6ea877f501729f46c84ac3c69357fad8849059a30dddb2a0a165b1864c56",
+  "version": "1.0.40",
+  "sha256": "f681c68f06f5ff91c8e00f4c86d6ec7d14dd0ac3e6fe3be23f52b6ff83cae9a8",
   "files": [
     {
       "path": "assets/adjustable_wrench-252gdv2s.glb.b64.txt",
@@ -663,14 +663,14 @@
       "size": 34187
     },
     {
-      "path": "assets/index-bch4x9j8.css",
-      "sha256": "58b3cfcb61d1acfa4c01a261952ae774409ff517c84b79e4c39739e06fd0e96f",
-      "size": 89098
+      "path": "assets/index-cf78jpha.css",
+      "sha256": "bf81b8b1b4a1fa82c939d9fb1498e739b206dbd61ff51639108ee39126ea4a26",
+      "size": 89283
     },
     {
-      "path": "assets/index-r3qq30db.js",
-      "sha256": "bad9058d58183898e0c2a401a260fae94224183d4f0ab16ebd702357b3c2dca3",
-      "size": 1643935
+      "path": "assets/index-n6fyv130.js",
+      "sha256": "baee270279969d59cc607ec4f6d5443614ca58c3aa304ce6c842c5437af4cf59",
+      "size": 1661044
     },
     {
       "path": "assets/integrally_suppressed_rifle-3jf1rvqq.glb.b64.txt",
@@ -1423,6 +1423,11 @@
       "size": 179970
     },
     {
+      "path": "assets/survivor_anims-fd5m8f1w.glb.b64.txt",
+      "sha256": "b8216e59712bc308171c13f4a00c3146affc0a6018700d42f25163f3c3ea1b3d",
+      "size": 1437041
+    },
+    {
       "path": "assets/tanker_carbine-hsdfj6tn.glb.b64.txt",
       "sha256": "77c106c1b501a87218485fd82b008817f4a83a3c25d115a229677feac09a0d57",
       "size": 106168
@@ -1548,8 +1553,13 @@
       "size": 2890843
     },
     {
+      "path": "assets/zombie_anims-a4a7b7qm.glb.b64.txt",
+      "sha256": "48d47c9b64cdc33fc09ef317843325fc8c03ed805c10e4f447d320b7beee78b5",
+      "size": 418003
+    },
+    {
       "path": "index.html",
-      "sha256": "83ec6ea877f501729f46c84ac3c69357fad8849059a30dddb2a0a165b1864c56",
+      "sha256": "f681c68f06f5ff91c8e00f4c86d6ec7d14dd0ac3e6fe3be23f52b6ff83cae9a8",
       "size": 714
     }
   ]
